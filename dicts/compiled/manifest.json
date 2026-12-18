@@ -1,0 +1,96 @@
+{
+  "source": "dicts/password",
+  "max_bytes": 104857600,
+  "input_files": 1541,
+  "input_lines": 278467587,
+  "skipped_files": 26,
+  "credential_passwords": 15499900,
+  "unique_lines": 145027652,
+  "parts": [
+    {
+      "name": "part-001.txt",
+      "bytes": 104857596,
+      "lines": 9613109
+    },
+    {
+      "name": "part-002.txt",
+      "bytes": 104857597,
+      "lines": 9188322
+    },
+    {
+      "name": "part-003.txt",
+      "bytes": 104857596,
+      "lines": 10238972
+    },
+    {
+      "name": "part-004.txt",
+      "bytes": 104857587,
+      "lines": 10996436
+    },
+    {
+      "name": "part-005.txt",
+      "bytes": 104857591,
+      "lines": 9514891
+    },
+    {
+      "name": "part-006.txt",
+      "bytes": 104857599,
+      "lines": 7896256
+    },
+    {
+      "name": "part-007.txt",
+      "bytes": 104857594,
+      "lines": 7888433
+    },
+    {
+      "name": "part-008.txt",
+      "bytes": 104857594,
+      "lines": 7850415
+    },
+    {
+      "name": "part-009.txt",
+      "bytes": 104857595,
+      "lines": 6812266
+    },
+    {
+      "name": "part-010.txt",
+      "bytes": 104857599,
+      "lines": 8366303
+    },
+    {
+      "name": "part-011.txt",
+      "bytes": 104857595,
+      "lines": 8414250
+    },
+    {
+      "name": "part-012.txt",
+      "bytes": 104857594,
+      "lines": 8064384
+    },
+    {
+      "name": "part-013.txt",
+      "bytes": 104857587,
+      "lines": 8483160
+    },
+    {
+      "name": "part-014.txt",
+      "bytes": 104857599,
+      "lines": 8269425
+    },
+    {
+      "name": "part-015.txt",
+      "bytes": 104857592,
+      "lines": 7549246
+    },
+    {
+      "name": "part-016.txt",
+      "bytes": 104857596,
+      "lines": 7202265
+    },
+    {
+      "name": "part-017.txt",
+      "bytes": 95836894,
+      "lines": 8679519
+    }
+  ]
+}

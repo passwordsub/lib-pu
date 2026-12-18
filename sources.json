@@ -1,0 +1,3063 @@
+{
+  "sources": [
+    {
+      "id": "pentester-special-dict",
+      "url": "https://github.com/evilc0deooo/PentesterSpecialDict.git",
+      "ref": "main",
+      "homepage": "https://github.com/evilc0deooo/PentesterSpecialDict/tree/main/password-attacks",
+      "license": "未声明（上游仓库没有 LICENSE 文件）",
+      "note": "只取 password-attacks。同仓库里的注入、XSS、命令执行、目录扫描等 payload 不收录。",
+      "include": [
+        {
+          "path": "password-attacks",
+          "dest": "dicts/password/pentester-special-dict"
+        }
+      ]
+    },
+    {
+      "id": "fuzz-dicts",
+      "url": "https://github.com/TheKingOfDuck/fuzzDicts.git",
+      "ref": "master",
+      "homepage": "https://github.com/TheKingOfDuck/fuzzDicts/tree/master/passwordDict",
+      "license": "未声明（上游仓库没有 LICENSE 文件）",
+      "note": "只取 passwordDict，以及 lotDict、routerDicts 里的口令文件。用户名、XSS、RCE、目录扫描等不收录。",
+      "include": [
+        {
+          "path": "passwordDict",
+          "dest": "dicts/password/fuzz-dicts"
+        },
+        {
+          "path": "lotDict/password.txt",
+          "dest": "dicts/password/fuzz-dicts/lotDict"
+        },
+        {
+          "path": "routerDicts/pass.txt",
+          "dest": "dicts/password/fuzz-dicts/routerDicts"
+        }
+      ]
+    },
+    {
+      "id": "dictionary-of-pentesting",
+      "url": "https://github.com/insightglacier/Dictionary-Of-Pentesting.git",
+      "ref": "master",
+      "homepage": "https://github.com/insightglacier/Dictionary-Of-Pentesting/tree/master/Password",
+      "license": "未声明（上游仓库没有 LICENSE 文件）",
+      "note": "取 Password、Wifi、Other、Service，以及 Device 和 Unix 里的口令文件。不收用户名、子域名、HTTP、CMS、目录和漏洞文档。",
+      "include": [
+        {
+          "path": "Password",
+          "dest": "dicts/password/dictionary-of-pentesting/Password"
+        },
+        {
+          "path": "Wifi",
+          "dest": "dicts/password/dictionary-of-pentesting/Wifi"
+        },
+        {
+          "path": "Other",
+          "dest": "dicts/password/dictionary-of-pentesting/Other"
+        },
+        {
+          "path": "Service",
+          "dest": "dicts/password/dictionary-of-pentesting/Service"
+        },
+        {
+          "path": "Device/400+_factory_default_router_pass_list.txt",
+          "dest": "dicts/password/dictionary-of-pentesting/Device"
+        },
+        {
+          "path": "Device/Scada_Password.csv",
+          "dest": "dicts/password/dictionary-of-pentesting/Device"
+        },
+        {
+          "path": "Device/cameradar/credentials.json",
+          "dest": "dicts/password/dictionary-of-pentesting/Device/cameradar"
+        },
+        {
+          "path": "Device/default_cred.txt",
+          "dest": "dicts/password/dictionary-of-pentesting/Device"
+        },
+        {
+          "path": "Device/default_password_list.txt",
+          "dest": "dicts/password/dictionary-of-pentesting/Device"
+        },
+        {
+          "path": "Device/ics-default-passwords.csv",
+          "dest": "dicts/password/dictionary-of-pentesting/Device"
+        },
+        {
+          "path": "Device/mirai.txt",
+          "dest": "dicts/password/dictionary-of-pentesting/Device"
+        },
+        {
+          "path": "Device/passwords.csv",
+          "dest": "dicts/password/dictionary-of-pentesting/Device"
+        },
+        {
+          "path": "Device/一些设备汇总.txt",
+          "dest": "dicts/password/dictionary-of-pentesting/Device"
+        },
+        {
+          "path": "Device/华为产品弱口令.xlsx",
+          "dest": "dicts/password/dictionary-of-pentesting/Device"
+        },
+        {
+          "path": "Device/常见安全产品系统默认口令清单.xlsx",
+          "dest": "dicts/password/dictionary-of-pentesting/Device"
+        },
+        {
+          "path": "Unix/john.txt",
+          "dest": "dicts/password/dictionary-of-pentesting/Unix"
+        },
+        {
+          "path": "Unix/unix_passwords.txt",
+          "dest": "dicts/password/dictionary-of-pentesting/Unix"
+        }
+      ]
+    },
+    {
+      "id": "fuzz-dic",
+      "url": "https://github.com/7hang/Fuzz_dic.git",
+      "ref": "master",
+      "homepage": "https://github.com/7hang/Fuzz_dic",
+      "license": "未声明（上游仓库没有 LICENSE 文件）",
+      "note": "仓库是平铺文件。只取口令、默认账号密码、键盘/拼音组合。不收用户名、路径、子域名、XSS，以及文件名标明撞库的 QQ 邮箱账号和账号密码。",
+      "include": [
+        {
+          "path": "360天擎-常用账号密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "Cisco VPN常见账号密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "DB2-password.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "FTP-password-top250.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "H3C ER3100-常用账号密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "H3C ER3200-常用账号密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "H3C ER3260-常用账号密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "H3C-常用账号密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "H3C S5120-SI-常用账号密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "H3C SecPath系列-常用账号密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "H3C iMC-常用账号密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "H3C智能管理中心-常用账号密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "Hillstone安全审计平台-常用账号密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "IOT设备常用登录密码top450.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "Jenkins常见账号密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "Juniper_SSG__5防火墙-常用账号密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "Juniper防火墙常见账号密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "LogBase日志管理综合审计系统-常用账号密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "MONGODB-passwd.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "Microsoft_SQL_Server-passwd.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "MySQL-passwd.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "ORACLE-passwd.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "POP3-passwd.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "PhpMyadmin常见账号密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "RDP-passwd.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "RDP-top20万.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "SANGFOR_AD_v5.1-常用账号密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "SANGFOR防火墙-常用账号密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "SMB-passwd.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "SNMPpasswd.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "SSH-passwd.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "SYBASE-passwd.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "TELNET-passwd.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "Tomcat-manager-password.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "TopAudit日志审计系统-常用账号密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "Websphere控制台弱口令.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "digit_and_letter_top100.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "digit_and_letter_top1000.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "digit_and_letter_top500.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "keyboard_top100.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "keyboard_top1万.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "keyboard_top500.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "kill防火墙(冠群金辰)-常用账号密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "pinyin_top100.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "pinyin_top500.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "pinyin_top50万.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "rdp-3389-top250.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "weblogic常见账号密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "webmin默认账号密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "webshell-pass.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "wifi_top2000_password.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "zabbix常用账号密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "中控考勤机web3.0-常用账号密码 .txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "中新金盾硬件防火墙-常用账号密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "出生日期-top10万.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "华为VPN-常见账号密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "华为安全产品默认用户名密码速查表.xlsx",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "华为防火墙-常见账号密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "各大机房装机默认密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "天清汉马USG防火墙-常用账号密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "天玥网络安全审计系统-常用账号密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "天融信VPN常见账号密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "天融信数据库审计系统-常用账号密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "天融信防火墙常见账号密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "天阗入侵检测与管理系统 V6.0-常用账号密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "天阗入侵检测与管理系统 V7.0-常用账号密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "安恒明御防火墙常见账号密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "山石网科-常用账号密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "方正防火墙-常用账号密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "明御WEB应用防火墙-常用账号密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "明御网站卫士-常用账号密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "明御运维审计与册风险控制系统-常用账号密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "泛微OA常见登陆账号密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "深信服AC6.0-常用账号密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "深信服AD3.9-常用账号密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "深信服AF(NGAF V2.2)-常用账号密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "深信服NGAF下一代应用防火墙(NGAF V4.3)-常用账号密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "深信服VPN-常用账号密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "深信服WAC ( WNS V2.6)-常用账号密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "深信服ipsec-VPN (SSL 5.5)-常用账号密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "深信服产品-常用账号密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "深信服科技 AD-常用账号密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "深信服负载均衡 AD 3.6-常用账号密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "深信服防火墙常见账号密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "科来网络回溯分析系统-常用账号密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "绿盟IPS常见账号密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "绿盟产品-常用账号密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "绿盟安全审计系统-常用账号密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "网关-Websense邮件安全网关-常用账号密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "网关-亿邮邮件网关-常用账号密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "网关-明御安全网关-常用账号密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "网关-明御攻防实验室平台-常用账号密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "网关-梭子鱼邮件存储网关-常用账号密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "网康日志中心-常用账号密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "网御WAF集中控制中心(V3.0R5.0)-常用账号密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "网御事件服务器-常用账号密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "网御入侵检测系统V3.2.72.0-常用账号密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "网御漏洞扫描系统-常用账号密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "网神SecFox运维安全管理与审计系统-常用账号密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "网神防火墙常见账号密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "网站登录密码-top1000.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "网站登录密码-top10万.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "网站登录密码-top1436.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "网站登录密码-top1万.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "网站登录密码-top2万.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "网站登录密码-top3000.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "网站登录密码-top500.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "网站登录密码-top500万.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "网站登录密码-top6000.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "网站登录密码-数字字母同时存在-top6万.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "网站登录密码-数字字母同时存在-top8万.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "网站登录密码-至少存在一个大写字母一个小写字母一个数字-top6万.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "网站登录密码-至少存在一个大写字母一个小写字母一个数字-top8万.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "网站登录密码-至少存在一个大写字母一个小写字母一个数字不能有三个相同字符和特殊符号-top6万.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "网站登录密码-至少存在一个大写字母一个小写字母一个数字不能有三个相同字符和特殊符号-top8万.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "网站登录密码-至少存在一个字母一个数字一个特殊符号-top3万.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "网站登录密码Top100.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "网站登录强密码（3条件满足）-top10万.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "网站登录强密码（4条件满足）-top2000.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "网站登录强密码（4条件满足）-top2500.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "网络卫士入侵检测系统-常用账号密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "网络安全审计系统（中科新业)-常用账号密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "联想网御-常用账号密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "联想网御入侵检测系统-常用账号密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "联想网御入侵检测系统IDS-常用账号密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "联想网御防火墙PowerV-常用账号密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "致远OA常见账号密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "路由器-EcomED-802EG-常用用户名密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "路由器-GVC DSL-802 ER3A-常用用户名密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "路由器-TP-LINKTD-8800-常用用户名密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "路由器-UTStar的ut-300R-常用用户名密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "路由器-WST的ART18CX-常用用户名密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "路由器-WST的RT1080-常用用户名密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "路由器-broadmax hsa300a-常用用户名密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "路由器-e-tek-常用用户名密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "路由器-etek-td ADSL_T07L006.0-常用用户名密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "路由器-sunrise的DSL-802E_R3A-常用用户名密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "路由器-sunrise的SR-DSL-AE-常用用户名密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "路由器-东信Ea700-常用用户名密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "路由器-中兴-常用用户名密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "路由器-亨威NSM500网速通-常用用户名密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "路由器-伊泰克-常用用户名密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "路由器-全向-常用用户名密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "路由器-全向QL1680-常用用户名密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "路由器-全向QL1688-常用用户名密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "路由器-全向QL1880-常用用户名密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "路由器-北电-常用用户名密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "路由器-华为SmartAXMT800-常用用户名密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "路由器-华硕-常用用户名密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "路由器-台湾突破EA110RS232-常用用户名密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "路由器-合勤zyxel642-常用用户名密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "路由器-同维DSL699E-常用用户名密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "路由器-大亚DB102-常用用户名密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "路由器-大唐-常用用户名密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "路由器-大恒-常用用户名密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "路由器-实达-常用用户名密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "路由器-实达2110EHROUTER-常用用户名密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "路由器-实达ADSL2110-EH-常用用户名密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "路由器-斯威特-常用用户名密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "路由器-普天-常用用户名密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "路由器-湖北邮通-常用用户名密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "路由器-神州数码-华硕-常用用户名密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "路由器-神州数码6010RA-常用用户名密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "路由器-科迈易通km300A-1-常用用户名密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "路由器-科迈易通km300A-A-常用用户名密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "路由器-科迈易通km300A-G-常用用户名密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "路由器-艾玛701H-常用用户名密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "路由器-艾玛701g-常用用户名密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "路由器-长虹ch-500E-常用用户名密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "路由器-阿尔卡特-常用用户名密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "路由器常见密码-top30.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "阿姆瑞特防火墙-常用账号密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "飞塔防火墙-常用账号密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        },
+        {
+          "path": "黑盾防火墙-常见账号密码.txt",
+          "dest": "dicts/password/fuzz-dic"
+        }
+      ]
+    },
+    {
+      "id": "s-blasting-dictionary",
+      "url": "https://github.com/shadowabi/S-BlastingDictionary.git",
+      "ref": "main",
+      "homepage": "https://github.com/shadowabi/S-BlastingDictionary",
+      "license": "Apache-2.0",
+      "note": "只取 password.txt、StrongPassword.txt、webshell.txt，并带上 LICENSE。不收用户名、参数、路径，以及 SQL字典.txt 里的注入语句。",
+      "include": [
+        {
+          "path": "password.txt",
+          "dest": "dicts/password/s-blasting-dictionary"
+        },
+        {
+          "path": "StrongPassword.txt",
+          "dest": "dicts/password/s-blasting-dictionary"
+        },
+        {
+          "path": "webshell.txt",
+          "dest": "dicts/password/s-blasting-dictionary"
+        },
+        {
+          "path": "LICENSE",
+          "dest": "dicts/password/s-blasting-dictionary"
+        }
+      ]
+    },
+    {
+      "id": "passwd-by-weak",
+      "url": "https://github.com/Erosion2020/passwdByWeak.git",
+      "ref": "main",
+      "homepage": "https://github.com/Erosion2020/passwdByWeak/tree/main",
+      "license": "未声明（上游仓库没有 LICENSE 文件）",
+      "note": "整仓三份都是弱口令，全部收录。",
+      "include": [
+        {
+          "path": "2024_top.txt",
+          "dest": "dicts/password/passwd-by-weak"
+        },
+        {
+          "path": "2024_top200_comp.txt",
+          "dest": "dicts/password/passwd-by-weak"
+        },
+        {
+          "path": "2024_top200_peop.txt",
+          "dest": "dicts/password/passwd-by-weak"
+        }
+      ]
+    },
+    {
+      "id": "seclists",
+      "url": "https://github.com/danielmiessler/SecLists.git",
+      "ref": "master",
+      "homepage": "https://github.com/danielmiessler/SecLists/tree/master/Passwords",
+      "license": "MIT",
+      "note": "只取 Passwords，并带上仓库根目录的 MIT LICENSE。不收 Usernames、Discovery、Fuzzing、Payloads、Web-Shells。",
+      "include": [
+        {
+          "path": "LICENSE",
+          "dest": "dicts/password/seclists",
+          "kind": "file"
+        },
+        {
+          "path": "Passwords",
+          "dest": "dicts/password/seclists/Passwords"
+        }
+      ]
+    },
+    {
+      "id": "super-wordlist",
+      "url": "https://github.com/CrackerCat/SuperWordlist.git",
+      "ref": "master",
+      "homepage": "https://github.com/CrackerCat/SuperWordlist",
+      "license": "未声明（上游仓库没有 LICENSE 文件）",
+      "note": "只取弱口令和默认账号口令。不收 SubDomain.txt，以及用户名、邮箱名列表。",
+      "include": [
+        {
+          "path": "FastPwds.txt",
+          "dest": "dicts/password/super-wordlist"
+        },
+        {
+          "path": "MidPwds.txt",
+          "dest": "dicts/password/super-wordlist"
+        },
+        {
+          "path": "MimiPwds.txt",
+          "dest": "dicts/password/super-wordlist"
+        },
+        {
+          "path": "PhpMyadmin_User_Pwds.txt",
+          "dest": "dicts/password/super-wordlist"
+        },
+        {
+          "path": "Tomcat_User_Pwds.txt",
+          "dest": "dicts/password/super-wordlist"
+        },
+        {
+          "path": "TopDevPwd.txt",
+          "dest": "dicts/password/super-wordlist"
+        },
+        {
+          "path": "User_Pwds.txt",
+          "dest": "dicts/password/super-wordlist"
+        },
+        {
+          "path": "basic_401_login.txt",
+          "dest": "dicts/password/super-wordlist"
+        }
+      ]
+    },
+    {
+      "id": "wpa-dictionary",
+      "url": "https://github.com/conwnet/wpa-dictionary.git",
+      "ref": "master",
+      "homepage": "https://github.com/conwnet/wpa-dictionary",
+      "license": "未声明（上游仓库没有 LICENSE 文件）",
+      "note": "只取 txt 口令。不收 README.md 和 normalize.py。",
+      "include": [
+        {
+          "path": "birthday.txt",
+          "dest": "dicts/password/wpa-dictionary"
+        },
+        {
+          "path": "birthday_Uddmmyyyy.txt",
+          "dest": "dicts/password/wpa-dictionary"
+        },
+        {
+          "path": "birthday_ddmmyyyy.txt",
+          "dest": "dicts/password/wpa-dictionary"
+        },
+        {
+          "path": "birthday_lddmmyyyy.txt",
+          "dest": "dicts/password/wpa-dictionary"
+        },
+        {
+          "path": "common.txt",
+          "dest": "dicts/password/wpa-dictionary"
+        },
+        {
+          "path": "english.txt",
+          "dest": "dicts/password/wpa-dictionary"
+        },
+        {
+          "path": "other-0.txt",
+          "dest": "dicts/password/wpa-dictionary"
+        },
+        {
+          "path": "other-1.txt",
+          "dest": "dicts/password/wpa-dictionary"
+        },
+        {
+          "path": "other-2.txt",
+          "dest": "dicts/password/wpa-dictionary"
+        }
+      ]
+    },
+    {
+      "id": "password-brute-dictionary",
+      "url": "https://github.com/zxcvbn001/password_brute_dictionary.git",
+      "ref": "master",
+      "homepage": "https://github.com/zxcvbn001/password_brute_dictionary",
+      "license": "未声明（上游仓库没有 LICENSE 文件）",
+      "note": "只取拼音、键盘组合、字母与数字混合。不收处理脚本和 README。",
+      "include": [
+        {
+          "path": "字母与数字混合",
+          "dest": "dicts/password/password-brute-dictionary/字母与数字混合"
+        },
+        {
+          "path": "拼音",
+          "dest": "dicts/password/password-brute-dictionary/拼音"
+        },
+        {
+          "path": "键盘组合",
+          "dest": "dicts/password/password-brute-dictionary/键盘组合"
+        }
+      ]
+    },
+    {
+      "id": "probable-wordlists",
+      "url": "https://github.com/berzerk0/Probable-Wordlists.git",
+      "ref": "master",
+      "homepage": "https://github.com/berzerk0/Probable-Wordlists",
+      "license": "CC-BY-SA-4.0",
+      "note": "只取仓库内的 top 口令和默认口令，并带上 License.txt。不收用户名、域名、种子和规则。全量不在 Git 仓库里。",
+      "include": [
+        {
+          "path": "License.txt",
+          "dest": "dicts/password/probable-wordlists",
+          "kind": "file"
+        },
+        {
+          "path": "Real-Passwords/Top207-probable-v2.txt",
+          "dest": "dicts/password/probable-wordlists/Real-Passwords"
+        },
+        {
+          "path": "Real-Passwords/Top1575-probable-v2.txt",
+          "dest": "dicts/password/probable-wordlists/Real-Passwords"
+        },
+        {
+          "path": "Real-Passwords/Top12Thousand-probable-v2.txt",
+          "dest": "dicts/password/probable-wordlists/Real-Passwords"
+        },
+        {
+          "path": "Real-Passwords/Top304Thousand-probable-v2.txt",
+          "dest": "dicts/password/probable-wordlists/Real-Passwords"
+        },
+        {
+          "path": "Real-Passwords/WPA-Length/Top62-WPA-probable-v2.txt",
+          "dest": "dicts/password/probable-wordlists/Real-Passwords/WPA-Length"
+        },
+        {
+          "path": "Real-Passwords/WPA-Length/Top447-WPA-probable-v2.txt",
+          "dest": "dicts/password/probable-wordlists/Real-Passwords/WPA-Length"
+        },
+        {
+          "path": "Real-Passwords/WPA-Length/Top4800-WPA-probable-v2.txt",
+          "dest": "dicts/password/probable-wordlists/Real-Passwords/WPA-Length"
+        },
+        {
+          "path": "Real-Passwords/WPA-Length/Top204Thousand-WPA-probable-v2.txt",
+          "dest": "dicts/password/probable-wordlists/Real-Passwords/WPA-Length"
+        },
+        {
+          "path": "Dictionary-Style/Technical_and_Default/Password_Default_ProbWL.txt",
+          "dest": "dicts/password/probable-wordlists"
+        }
+      ]
+    },
+    {
+      "id": "passphrase-wordlist",
+      "url": "https://github.com/initstring/passphrase-wordlist.git",
+      "ref": "master",
+      "homepage": "https://github.com/initstring/passphrase-wordlist/releases/tag/v2025.1",
+      "license": "MIT",
+      "note": "Git 仓库只取 LICENSE。词表从 release v2025.1 下载。",
+      "include": [
+        {
+          "path": "LICENSE",
+          "dest": "dicts/password/passphrase-wordlist",
+          "kind": "file"
+        }
+      ],
+      "downloads": [
+        {
+          "url": "https://github.com/initstring/passphrase-wordlist/releases/download/v2025.1/passphrases.txt",
+          "dest": "dicts/password/passphrase-wordlist/passphrases.txt"
+        }
+      ]
+    },
+    {
+      "id": "social-engineering-dictionary-generator",
+      "url": "https://github.com/zgjx6/SocialEngineeringDictionaryGenerator.git",
+      "ref": "python-1.0",
+      "homepage": "https://github.com/zgjx6/SocialEngineeringDictionaryGenerator/tree/python-1.0/build/static/file",
+      "license": "MIT",
+      "note": "当前主分支是个人信息生成页，没有词表。口令在 python-1.0。csdn_1700.txt 已包含在 10000pass.txt 中，不重复收录。页面、部署文件不收。",
+      "include": [
+        {
+          "path": "LICENSE",
+          "dest": "dicts/password/social-engineering-dictionary-generator",
+          "kind": "file"
+        },
+        {
+          "path": "build/static/file/10000pass.txt",
+          "dest": "dicts/password/social-engineering-dictionary-generator",
+          "kind": "file"
+        },
+        {
+          "path": "build/static/file/NCSC_PwnedPasswordTop100k.txt",
+          "dest": "dicts/password/social-engineering-dictionary-generator",
+          "kind": "file"
+        },
+        {
+          "path": "build/static/file/mypass100.txt",
+          "dest": "dicts/password/social-engineering-dictionary-generator",
+          "kind": "file"
+        }
+      ]
+    },
+    {
+      "id": "fuzz-dicts-cpkkcb",
+      "url": "https://github.com/cpkkcb/fuzzDicts.git",
+      "ref": "main",
+      "homepage": "https://github.com/cpkkcb/fuzzDicts",
+      "license": "未声明（上游仓库没有 LICENSE 文件）",
+      "note": "只取 pass.txt 和 pass_top.txt。路径、用户名、参数和上传字典不收。README 里的 pass_kill.txt 不在仓库中。",
+      "include": [
+        {
+          "path": "pass.txt",
+          "dest": "dicts/password/fuzz-dicts-cpkkcb",
+          "kind": "file"
+        },
+        {
+          "path": "pass_top.txt",
+          "dest": "dicts/password/fuzz-dicts-cpkkcb",
+          "kind": "file"
+        }
+      ]
+    },
+    {
+      "id": "strong-weak-password",
+      "url": "https://github.com/wxi3/strong-weak-password.git",
+      "ref": "master",
+      "homepage": "https://github.com/wxi3/strong-weak-password",
+      "license": "未声明（上游仓库没有 LICENSE 文件）",
+      "note": "只取常见口令、字母数字组合、MySQL 口令、WebShell 口令和身份证后六位模式。用户名、路径、LFI、手机号列表和检查工具程序不收。",
+      "include": [
+        {
+          "path": "3位字母数字+常用密码（50104）.txt",
+          "dest": "dicts/password/strong-weak-password",
+          "kind": "file"
+        },
+        {
+          "path": "4位字母数字+常用密码（1729309）.txt",
+          "dest": "dicts/password/strong-weak-password",
+          "kind": "file"
+        },
+        {
+          "path": "MySQL-Password（3050）.txt",
+          "dest": "dicts/password/strong-weak-password",
+          "kind": "file"
+        },
+        {
+          "path": "Password-Top1000（1010）.txt",
+          "dest": "dicts/password/strong-weak-password",
+          "kind": "file"
+        },
+        {
+          "path": "Password-Top10W（99943）.txt",
+          "dest": "dicts/password/strong-weak-password",
+          "kind": "file"
+        },
+        {
+          "path": "WebShell-Password（433616）.txt",
+          "dest": "dicts/password/strong-weak-password",
+          "kind": "file"
+        },
+        {
+          "path": "常见身份证后六位字典（337590）.txt",
+          "dest": "dicts/password/strong-weak-password",
+          "kind": "file"
+        }
+      ]
+    },
+    {
+      "id": "fuzzing-dicts",
+      "url": "https://github.com/3had0w/Fuzzing-Dicts.git",
+      "ref": "master",
+      "homepage": "https://github.com/3had0w/Fuzzing-Dicts",
+      "license": "未声明（上游仓库没有 LICENSE 文件）",
+      "note": "根目录口令与 strong-weak-password 是同一批文件，这里只补 Somd5 的口令、英文单词、日期和 7 位数字模式。目录、用户名、姓名、汉字表、域名后缀、手机号列表和检查工具不收。",
+      "include": [
+        {
+          "path": "Somd5 Dictionary/somd5-top1w.txt",
+          "dest": "dicts/password/fuzzing-dicts/Somd5 Dictionary",
+          "kind": "file"
+        },
+        {
+          "path": "Somd5 Dictionary/somd5-english.txt",
+          "dest": "dicts/password/fuzzing-dicts/Somd5 Dictionary",
+          "kind": "file"
+        },
+        {
+          "path": "Somd5 Dictionary/somd5-mobile.txt",
+          "dest": "dicts/password/fuzzing-dicts/Somd5 Dictionary",
+          "kind": "file"
+        },
+        {
+          "path": "Somd5 Dictionary/yyyymmdd-1960-2020.txt",
+          "dest": "dicts/password/fuzzing-dicts/Somd5 Dictionary",
+          "kind": "file"
+        },
+        {
+          "path": "Somd5 Dictionary/username-num-top1000.txt",
+          "dest": "dicts/password/fuzzing-dicts/Somd5 Dictionary",
+          "kind": "file"
+        },
+        {
+          "path": "Somd5 Dictionary/SoMD5-Monthly-statistics/2017-01.txt",
+          "dest": "dicts/password/fuzzing-dicts/Somd5 Dictionary/SoMD5-Monthly-statistics",
+          "kind": "file"
+        },
+        {
+          "path": "Somd5 Dictionary/SoMD5-Monthly-statistics/2017-02.txt",
+          "dest": "dicts/password/fuzzing-dicts/Somd5 Dictionary/SoMD5-Monthly-statistics",
+          "kind": "file"
+        },
+        {
+          "path": "Somd5 Dictionary/SoMD5-Monthly-statistics/2017-03.txt",
+          "dest": "dicts/password/fuzzing-dicts/Somd5 Dictionary/SoMD5-Monthly-statistics",
+          "kind": "file"
+        },
+        {
+          "path": "Somd5 Dictionary/SoMD5-Monthly-statistics/2017-04.txt",
+          "dest": "dicts/password/fuzzing-dicts/Somd5 Dictionary/SoMD5-Monthly-statistics",
+          "kind": "file"
+        },
+        {
+          "path": "Somd5 Dictionary/SoMD5-Monthly-statistics/2017-05.txt",
+          "dest": "dicts/password/fuzzing-dicts/Somd5 Dictionary/SoMD5-Monthly-statistics",
+          "kind": "file"
+        },
+        {
+          "path": "Somd5 Dictionary/SoMD5-Monthly-statistics/2017-06.txt",
+          "dest": "dicts/password/fuzzing-dicts/Somd5 Dictionary/SoMD5-Monthly-statistics",
+          "kind": "file"
+        },
+        {
+          "path": "Somd5 Dictionary/SoMD5-Monthly-statistics/2017-07.txt",
+          "dest": "dicts/password/fuzzing-dicts/Somd5 Dictionary/SoMD5-Monthly-statistics",
+          "kind": "file"
+        },
+        {
+          "path": "Somd5 Dictionary/SoMD5-Monthly-statistics/2017-08.txt",
+          "dest": "dicts/password/fuzzing-dicts/Somd5 Dictionary/SoMD5-Monthly-statistics",
+          "kind": "file"
+        },
+        {
+          "path": "Somd5 Dictionary/SoMD5-Monthly-statistics/2017-09.txt",
+          "dest": "dicts/password/fuzzing-dicts/Somd5 Dictionary/SoMD5-Monthly-statistics",
+          "kind": "file"
+        },
+        {
+          "path": "Somd5 Dictionary/SoMD5-Monthly-statistics/2017-10.txt",
+          "dest": "dicts/password/fuzzing-dicts/Somd5 Dictionary/SoMD5-Monthly-statistics",
+          "kind": "file"
+        },
+        {
+          "path": "Somd5 Dictionary/SoMD5-Monthly-statistics/2017-11.txt",
+          "dest": "dicts/password/fuzzing-dicts/Somd5 Dictionary/SoMD5-Monthly-statistics",
+          "kind": "file"
+        },
+        {
+          "path": "Somd5 Dictionary/SoMD5-Monthly-statistics/2017-12.txt",
+          "dest": "dicts/password/fuzzing-dicts/Somd5 Dictionary/SoMD5-Monthly-statistics",
+          "kind": "file"
+        },
+        {
+          "path": "Somd5 Dictionary/SoMD5-Monthly-statistics/2017-top100.txt",
+          "dest": "dicts/password/fuzzing-dicts/Somd5 Dictionary/SoMD5-Monthly-statistics",
+          "kind": "file"
+        }
+      ]
+    },
+    {
+      "id": "sec-dictionary",
+      "url": "https://github.com/mstxq17/SeCDictionary.git",
+      "ref": "main",
+      "homepage": "https://github.com/mstxq17/SeCDictionary",
+      "license": "未声明（上游仓库没有 LICENSE 文件）",
+      "note": "只取弱口令、常见口令、服务口令、设备默认口令和 rockyou 分段。用户名、SQL 万能密码、注入、XSS、RCE、SSRF、路径和上传文件不收。",
+      "include": [
+        {
+          "path": "FTP爆破/pass#number#4.txt",
+          "dest": "dicts/password/sec-dictionary/FTP爆破",
+          "kind": "file"
+        },
+        {
+          "path": "TOP 200 常用 PASSWORD/china.txt",
+          "dest": "dicts/password/sec-dictionary/TOP 200 常用 PASSWORD",
+          "kind": "file"
+        },
+        {
+          "path": "TOP 200 常用 PASSWORD/country.txt",
+          "dest": "dicts/password/sec-dictionary/TOP 200 常用 PASSWORD",
+          "kind": "file"
+        },
+        {
+          "path": "TOP 200 常用 PASSWORD/info.txt",
+          "dest": "dicts/password/sec-dictionary/TOP 200 常用 PASSWORD",
+          "kind": "file"
+        },
+        {
+          "path": "druid/pass.txt",
+          "dest": "dicts/password/sec-dictionary/druid",
+          "kind": "file"
+        },
+        {
+          "path": "druid/pass_small.txt",
+          "dest": "dicts/password/sec-dictionary/druid",
+          "kind": "file"
+        },
+        {
+          "path": "ssh爆破/password-100.txt",
+          "dest": "dicts/password/sec-dictionary/ssh爆破",
+          "kind": "file"
+        },
+        {
+          "path": "ssh爆破/password-1000.txt",
+          "dest": "dicts/password/sec-dictionary/ssh爆破",
+          "kind": "file"
+        },
+        {
+          "path": "ssh爆破/password-10k.txt",
+          "dest": "dicts/password/sec-dictionary/ssh爆破",
+          "kind": "file"
+        },
+        {
+          "path": "弱口令/2011passwd-Top25.txt",
+          "dest": "dicts/password/sec-dictionary/弱口令",
+          "kind": "file"
+        },
+        {
+          "path": "弱口令/2012passwd-Top25.txt",
+          "dest": "dicts/password/sec-dictionary/弱口令",
+          "kind": "file"
+        },
+        {
+          "path": "弱口令/2013passwd-Top25.txt",
+          "dest": "dicts/password/sec-dictionary/弱口令",
+          "kind": "file"
+        },
+        {
+          "path": "弱口令/2014passwd-Top25.txt",
+          "dest": "dicts/password/sec-dictionary/弱口令",
+          "kind": "file"
+        },
+        {
+          "path": "弱口令/2015passwd-Top25.txt",
+          "dest": "dicts/password/sec-dictionary/弱口令",
+          "kind": "file"
+        },
+        {
+          "path": "弱口令/2016passwd-Top25.txt",
+          "dest": "dicts/password/sec-dictionary/弱口令",
+          "kind": "file"
+        },
+        {
+          "path": "弱口令/2017passwd-Top25.txt",
+          "dest": "dicts/password/sec-dictionary/弱口令",
+          "kind": "file"
+        },
+        {
+          "path": "弱口令/2018passwd-Top25.txt",
+          "dest": "dicts/password/sec-dictionary/弱口令",
+          "kind": "file"
+        },
+        {
+          "path": "弱口令/2019passwd-Top200.txt",
+          "dest": "dicts/password/sec-dictionary/弱口令",
+          "kind": "file"
+        },
+        {
+          "path": "弱口令/2020passwd-Top200.txt",
+          "dest": "dicts/password/sec-dictionary/弱口令",
+          "kind": "file"
+        },
+        {
+          "path": "弱口令/2021passwd-CN-Top200.txt",
+          "dest": "dicts/password/sec-dictionary/弱口令",
+          "kind": "file"
+        },
+        {
+          "path": "弱口令/2021passwd-US-Top200.txt",
+          "dest": "dicts/password/sec-dictionary/弱口令",
+          "kind": "file"
+        },
+        {
+          "path": "弱口令/SSH-passwd-Top30.txt",
+          "dest": "dicts/password/sec-dictionary/弱口令",
+          "kind": "file"
+        },
+        {
+          "path": "弱口令/passwd-CN-Top10000.txt",
+          "dest": "dicts/password/sec-dictionary/弱口令",
+          "kind": "file"
+        },
+        {
+          "path": "弱口令/passwd-EN-Top10000.txt",
+          "dest": "dicts/password/sec-dictionary/弱口令",
+          "kind": "file"
+        },
+        {
+          "path": "弱口令/passwd-keyboard-Top500.txt",
+          "dest": "dicts/password/sec-dictionary/弱口令",
+          "kind": "file"
+        },
+        {
+          "path": "弱口令/passwd-top1000.txt",
+          "dest": "dicts/password/sec-dictionary/弱口令",
+          "kind": "file"
+        },
+        {
+          "path": "弱口令/pwd.txt",
+          "dest": "dicts/password/sec-dictionary/弱口令",
+          "kind": "file"
+        },
+        {
+          "path": "弱口令/rockyou-top15000.txt",
+          "dest": "dicts/password/sec-dictionary/弱口令",
+          "kind": "file"
+        },
+        {
+          "path": "弱口令/rockyou字典/rockyou-part1(1-25000).txt",
+          "dest": "dicts/password/sec-dictionary/弱口令/rockyou字典",
+          "kind": "file"
+        },
+        {
+          "path": "弱口令/rockyou字典/rockyou-part2(25001-45000).txt",
+          "dest": "dicts/password/sec-dictionary/弱口令/rockyou字典",
+          "kind": "file"
+        },
+        {
+          "path": "弱口令/rockyou字典/rockyou-part3(45001-65000).txt",
+          "dest": "dicts/password/sec-dictionary/弱口令/rockyou字典",
+          "kind": "file"
+        },
+        {
+          "path": "弱口令/rockyou字典/rockyou-part4(65001-85000).txt",
+          "dest": "dicts/password/sec-dictionary/弱口令/rockyou字典",
+          "kind": "file"
+        },
+        {
+          "path": "弱口令/rockyou字典/rockyou-part5(85001-1000000).txt",
+          "dest": "dicts/password/sec-dictionary/弱口令/rockyou字典",
+          "kind": "file"
+        },
+        {
+          "path": "弱口令/rockyou字典/rockyou-part6(1000001-1200000).txt",
+          "dest": "dicts/password/sec-dictionary/弱口令/rockyou字典",
+          "kind": "file"
+        },
+        {
+          "path": "弱口令/rockyou字典/rockyou-part7(1200001-14344372).txt",
+          "dest": "dicts/password/sec-dictionary/弱口令/rockyou字典",
+          "kind": "file"
+        },
+        {
+          "path": "弱口令/设备弱口令/weblogic默认口令",
+          "dest": "dicts/password/sec-dictionary/弱口令/设备弱口令",
+          "kind": "file"
+        },
+        {
+          "path": "弱口令/设备弱口令/常见设备默认弱口令.md",
+          "dest": "dicts/password/sec-dictionary/弱口令/设备弱口令",
+          "kind": "file"
+        },
+        {
+          "path": "弱口令/other/password-attacks/13w-password.txt",
+          "dest": "dicts/password/sec-dictionary/弱口令/other/password-attacks",
+          "kind": "file"
+        },
+        {
+          "path": "弱口令/other/password-attacks/2015-password.txt",
+          "dest": "dicts/password/sec-dictionary/弱口令/other/password-attacks",
+          "kind": "file"
+        },
+        {
+          "path": "弱口令/other/password-attacks/3-num-verification-code.txt",
+          "dest": "dicts/password/sec-dictionary/弱口令/other/password-attacks",
+          "kind": "file"
+        },
+        {
+          "path": "弱口令/other/password-attacks/4-num-verification-code.txt",
+          "dest": "dicts/password/sec-dictionary/弱口令/other/password-attacks",
+          "kind": "file"
+        },
+        {
+          "path": "弱口令/other/password-attacks/6-num-verification-code.txt",
+          "dest": "dicts/password/sec-dictionary/弱口令/other/password-attacks",
+          "kind": "file"
+        },
+        {
+          "path": "弱口令/other/password-attacks/all-pass.txt",
+          "dest": "dicts/password/sec-dictionary/弱口令/other/password-attacks",
+          "kind": "file"
+        },
+        {
+          "path": "弱口令/other/password-attacks/password-rule.txt",
+          "dest": "dicts/password/sec-dictionary/弱口令/other/password-attacks",
+          "kind": "file"
+        },
+        {
+          "path": "弱口令/other/password-attacks/rdp-password-big-dic.txt",
+          "dest": "dicts/password/sec-dictionary/弱口令/other/password-attacks",
+          "kind": "file"
+        },
+        {
+          "path": "弱口令/other/password-attacks/rdp-password.txt",
+          "dest": "dicts/password/sec-dictionary/弱口令/other/password-attacks",
+          "kind": "file"
+        },
+        {
+          "path": "弱口令/other/password-attacks/router-password.txt",
+          "dest": "dicts/password/sec-dictionary/弱口令/other/password-attacks",
+          "kind": "file"
+        },
+        {
+          "path": "弱口令/other/password-attacks/somd5-top1w.txt",
+          "dest": "dicts/password/sec-dictionary/弱口令/other/password-attacks",
+          "kind": "file"
+        },
+        {
+          "path": "弱口令/other/password-attacks/ssh-password.txt",
+          "dest": "dicts/password/sec-dictionary/弱口令/other/password-attacks",
+          "kind": "file"
+        },
+        {
+          "path": "弱口令/other/password-attacks/top100-passwords.txt",
+          "dest": "dicts/password/sec-dictionary/弱口令/other/password-attacks",
+          "kind": "file"
+        },
+        {
+          "path": "弱口令/other/password-attacks/top1000.txt",
+          "dest": "dicts/password/sec-dictionary/弱口令/other/password-attacks",
+          "kind": "file"
+        },
+        {
+          "path": "弱口令/other/password-attacks/top19576.txt",
+          "dest": "dicts/password/sec-dictionary/弱口令/other/password-attacks",
+          "kind": "file"
+        },
+        {
+          "path": "弱口令/other/password-attacks/top20-passwords.txt",
+          "dest": "dicts/password/sec-dictionary/弱口令/other/password-attacks",
+          "kind": "file"
+        },
+        {
+          "path": "弱口令/other/password-attacks/top3000.txt",
+          "dest": "dicts/password/sec-dictionary/弱口令/other/password-attacks",
+          "kind": "file"
+        },
+        {
+          "path": "弱口令/other/password-attacks/top6000.txt",
+          "dest": "dicts/password/sec-dictionary/弱口令/other/password-attacks",
+          "kind": "file"
+        },
+        {
+          "path": "弱口令/other/password-attacks/webshell-password .txt",
+          "dest": "dicts/password/sec-dictionary/弱口令/other/password-attacks",
+          "kind": "file"
+        },
+        {
+          "path": "弱口令/other/password-attacks/wifi-top2000-passwd.txt",
+          "dest": "dicts/password/sec-dictionary/弱口令/other/password-attacks",
+          "kind": "file"
+        },
+        {
+          "path": "弱口令/other/password-attacks/键盘密码组合.txt",
+          "dest": "dicts/password/sec-dictionary/弱口令/other/password-attacks",
+          "kind": "file"
+        },
+        {
+          "path": "弱口令/other/password-attacks/默认验证码.txt",
+          "dest": "dicts/password/sec-dictionary/弱口令/other/password-attacks",
+          "kind": "file"
+        },
+        {
+          "path": "弱口令/other/password/somd5-1000.txt",
+          "dest": "dicts/password/sec-dictionary/弱口令/other/password",
+          "kind": "file"
+        },
+        {
+          "path": "弱口令/other/password/somd5-english.txt",
+          "dest": "dicts/password/sec-dictionary/弱口令/other/password",
+          "kind": "file"
+        },
+        {
+          "path": "弱口令/other/password/somd5-pass-top20w.txt",
+          "dest": "dicts/password/sec-dictionary/弱口令/other/password",
+          "kind": "file"
+        },
+        {
+          "path": "弱口令/other/password/somd5-top1w.txt",
+          "dest": "dicts/password/sec-dictionary/弱口令/other/password",
+          "kind": "file"
+        },
+        {
+          "path": "弱口令/other/password/somd5top10w.txt",
+          "dest": "dicts/password/sec-dictionary/弱口令/other/password",
+          "kind": "file"
+        },
+        {
+          "path": "弱口令/other/password/top1.8w-new.txt",
+          "dest": "dicts/password/sec-dictionary/弱口令/other/password",
+          "kind": "file"
+        },
+        {
+          "path": "弱口令/other/password/top1500.txt",
+          "dest": "dicts/password/sec-dictionary/弱口令/other/password",
+          "kind": "file"
+        },
+        {
+          "path": "弱口令/other/password/webshellpassword.txt",
+          "dest": "dicts/password/sec-dictionary/弱口令/other/password",
+          "kind": "file"
+        },
+        {
+          "path": "弱口令/other/password/内网top100.txt",
+          "dest": "dicts/password/sec-dictionary/弱口令/other/password",
+          "kind": "file"
+        },
+        {
+          "path": "弱口令/other/password/国内top1000-admin变种.txt",
+          "dest": "dicts/password/sec-dictionary/弱口令/other/password",
+          "kind": "file"
+        },
+        {
+          "path": "弱口令/other/password/国内top1000.txt",
+          "dest": "dicts/password/sec-dictionary/弱口令/other/password",
+          "kind": "file"
+        },
+        {
+          "path": "弱口令/other/password/弱密码top100.txt",
+          "dest": "dicts/password/sec-dictionary/弱口令/other/password",
+          "kind": "file"
+        },
+        {
+          "path": "弱口令/other/password/老外top1200.txt",
+          "dest": "dicts/password/sec-dictionary/弱口令/other/password",
+          "kind": "file"
+        },
+        {
+          "path": "弱口令/other/password-attacks/strong-password/四个条件至少满足三个的6位数密码107965条.txt",
+          "dest": "dicts/password/sec-dictionary/弱口令/other/password-attacks/strong-password",
+          "kind": "file"
+        },
+        {
+          "path": "弱口令/other/password-attacks/strong-password/四个条件至少满足三个的8位数密码91286条.txt",
+          "dest": "dicts/password/sec-dictionary/弱口令/other/password-attacks/strong-password",
+          "kind": "file"
+        },
+        {
+          "path": "弱口令/other/password-attacks/strong-password/密码字典4952222条.txt",
+          "dest": "dicts/password/sec-dictionary/弱口令/other/password-attacks/strong-password",
+          "kind": "file"
+        },
+        {
+          "path": "弱口令/other/password-attacks/strong-password/数字和字母同时存在的6位数密码76905条.txt",
+          "dest": "dicts/password/sec-dictionary/弱口令/other/password-attacks/strong-password",
+          "kind": "file"
+        },
+        {
+          "path": "弱口令/other/password-attacks/strong-password/数字和字母同时存在的8位数密码60850条.txt",
+          "dest": "dicts/password/sec-dictionary/弱口令/other/password-attacks/strong-password",
+          "kind": "file"
+        },
+        {
+          "path": "弱口令/other/password-attacks/strong-password/某集团下发的弱口令字典.txt",
+          "dest": "dicts/password/sec-dictionary/弱口令/other/password-attacks/strong-password",
+          "kind": "file"
+        },
+        {
+          "path": "弱口令/other/password-attacks/strong-password/符合四个条件的6位数密码1633条.txt",
+          "dest": "dicts/password/sec-dictionary/弱口令/other/password-attacks/strong-password",
+          "kind": "file"
+        },
+        {
+          "path": "弱口令/other/password-attacks/strong-password/符合四个条件的8位数密码1420条.txt",
+          "dest": "dicts/password/sec-dictionary/弱口令/other/password-attacks/strong-password",
+          "kind": "file"
+        },
+        {
+          "path": "弱口令/other/password-attacks/strong-password/至少存在一个大写字母一个小写字母一个数字不能有三个相同的字符和特殊符号的6位数密码76905条.txt",
+          "dest": "dicts/password/sec-dictionary/弱口令/other/password-attacks/strong-password",
+          "kind": "file"
+        },
+        {
+          "path": "弱口令/other/password-attacks/strong-password/至少存在一个大写字母一个小写字母一个数字不能有三个相同的字符和特殊符号的8位数密码60850条.txt",
+          "dest": "dicts/password/sec-dictionary/弱口令/other/password-attacks/strong-password",
+          "kind": "file"
+        },
+        {
+          "path": "弱口令/other/password-attacks/strong-password/至少存在一个大写字母一个小写字母一个数字的6位数密码75945条.txt",
+          "dest": "dicts/password/sec-dictionary/弱口令/other/password-attacks/strong-password",
+          "kind": "file"
+        },
+        {
+          "path": "弱口令/other/password-attacks/strong-password/至少存在一个大写字母一个小写字母一个数字的8位数密码59995条.txt",
+          "dest": "dicts/password/sec-dictionary/弱口令/other/password-attacks/strong-password",
+          "kind": "file"
+        },
+        {
+          "path": "弱口令/other/password-attacks/strong-password/至少存在一个字母一个数字一个特殊符号的6位数密码27566条.txt",
+          "dest": "dicts/password/sec-dictionary/弱口令/other/password-attacks/strong-password",
+          "kind": "file"
+        },
+        {
+          "path": "弱口令/other/password-attacks/strong-password/至少存在一个字母一个数字一个特殊符号的8位数密码26860条.txt",
+          "dest": "dicts/password/sec-dictionary/弱口令/other/password-attacks/strong-password",
+          "kind": "file"
+        },
+        {
+          "path": "弱口令/other/password-attacks/设备密码/default-password-list.xlsx",
+          "dest": "dicts/password/sec-dictionary/弱口令/other/password-attacks/设备密码",
+          "kind": "file"
+        },
+        {
+          "path": "弱口令/other/password-attacks/设备密码/四千个厂商默认帐号密码、默认密码.xlsx",
+          "dest": "dicts/password/sec-dictionary/弱口令/other/password-attacks/设备密码",
+          "kind": "file"
+        }
+      ]
+    },
+    {
+      "id": "fuzzdb",
+      "url": "https://github.com/tennc/fuzzdb.git",
+      "ref": "master",
+      "homepage": "https://github.com/tennc/fuzzdb/tree/master/dict/big-dict_457M/%E7%88%86%E7%A0%B4",
+      "license": "GPL-3.0",
+      "note": "只取 big-dict_457M/爆破 里的口令。相同内容只留一份。机房 IP 段不收。同仓库的其他目录不收。",
+      "include": [
+        {
+          "path": "LICENSE",
+          "dest": "dicts/password/fuzzdb",
+          "kind": "file"
+        },
+        {
+          "path": "dict/big-dict_457M/爆破/IDC服务器爆破机房字典.txt",
+          "dest": "dicts/password/fuzzdb/爆破",
+          "kind": "file"
+        },
+        {
+          "path": "dict/big-dict_457M/爆破/强大的3389服务器爆破字典.txt",
+          "dest": "dicts/password/fuzzdb/爆破",
+          "kind": "file"
+        },
+        {
+          "path": "dict/big-dict_457M/爆破/服务器爆破字典.txt",
+          "dest": "dicts/password/fuzzdb/爆破",
+          "kind": "file"
+        },
+        {
+          "path": "dict/big-dict_457M/爆破/机房服务器字典.txt",
+          "dest": "dicts/password/fuzzdb/爆破",
+          "kind": "file"
+        },
+        {
+          "path": "dict/big-dict_457M/爆破/超级字典.txt_OK.txt",
+          "dest": "dicts/password/fuzzdb/爆破",
+          "kind": "file"
+        },
+        {
+          "path": "dict/big-dict_457M/爆破/3389/3389不是一般牛逼的字典.txt",
+          "dest": "dicts/password/fuzzdb/爆破/3389",
+          "kind": "file"
+        },
+        {
+          "path": "dict/big-dict_457M/爆破/3389/3389爆破给力字典字典.txt",
+          "dest": "dicts/password/fuzzdb/爆破/3389",
+          "kind": "file"
+        },
+        {
+          "path": "dict/big-dict_457M/爆破/3389/3389字典大全/3389字典/1433强汗字典.txt",
+          "dest": "dicts/password/fuzzdb/爆破/3389/3389字典大全/3389字典",
+          "kind": "file"
+        },
+        {
+          "path": "dict/big-dict_457M/爆破/3389/3389字典大全/3389字典/3389 10.txt",
+          "dest": "dicts/password/fuzzdb/爆破/3389/3389字典大全/3389字典",
+          "kind": "file"
+        },
+        {
+          "path": "dict/big-dict_457M/爆破/3389/3389字典大全/3389字典/3389 13.txt",
+          "dest": "dicts/password/fuzzdb/爆破/3389/3389字典大全/3389字典",
+          "kind": "file"
+        },
+        {
+          "path": "dict/big-dict_457M/爆破/3389/3389字典大全/3389字典/3389 16.txt",
+          "dest": "dicts/password/fuzzdb/爆破/3389/3389字典大全/3389字典",
+          "kind": "file"
+        },
+        {
+          "path": "dict/big-dict_457M/爆破/3389/3389字典大全/3389字典/3389 17.txt",
+          "dest": "dicts/password/fuzzdb/爆破/3389/3389字典大全/3389字典",
+          "kind": "file"
+        },
+        {
+          "path": "dict/big-dict_457M/爆破/3389/3389字典大全/3389字典/3389 18.txt",
+          "dest": "dicts/password/fuzzdb/爆破/3389/3389字典大全/3389字典",
+          "kind": "file"
+        },
+        {
+          "path": "dict/big-dict_457M/爆破/3389/3389字典大全/3389字典/3389 19.txt",
+          "dest": "dicts/password/fuzzdb/爆破/3389/3389字典大全/3389字典",
+          "kind": "file"
+        },
+        {
+          "path": "dict/big-dict_457M/爆破/3389/3389字典大全/3389字典/3389 20.txt",
+          "dest": "dicts/password/fuzzdb/爆破/3389/3389字典大全/3389字典",
+          "kind": "file"
+        },
+        {
+          "path": "dict/big-dict_457M/爆破/3389/3389字典大全/3389字典/3389 21.txt",
+          "dest": "dicts/password/fuzzdb/爆破/3389/3389字典大全/3389字典",
+          "kind": "file"
+        },
+        {
+          "path": "dict/big-dict_457M/爆破/3389/3389字典大全/3389字典/3389 22.txt",
+          "dest": "dicts/password/fuzzdb/爆破/3389/3389字典大全/3389字典",
+          "kind": "file"
+        },
+        {
+          "path": "dict/big-dict_457M/爆破/3389/3389字典大全/3389字典/3389 23.txt",
+          "dest": "dicts/password/fuzzdb/爆破/3389/3389字典大全/3389字典",
+          "kind": "file"
+        },
+        {
+          "path": "dict/big-dict_457M/爆破/3389/3389字典大全/3389字典/3389 24.txt",
+          "dest": "dicts/password/fuzzdb/爆破/3389/3389字典大全/3389字典",
+          "kind": "file"
+        },
+        {
+          "path": "dict/big-dict_457M/爆破/3389/3389字典大全/3389字典/3389 27.txt",
+          "dest": "dicts/password/fuzzdb/爆破/3389/3389字典大全/3389字典",
+          "kind": "file"
+        },
+        {
+          "path": "dict/big-dict_457M/爆破/3389/3389字典大全/3389字典/3389.txt",
+          "dest": "dicts/password/fuzzdb/爆破/3389/3389字典大全/3389字典",
+          "kind": "file"
+        },
+        {
+          "path": "dict/big-dict_457M/爆破/3389/3389字典大全/3389字典/33891.txt",
+          "dest": "dicts/password/fuzzdb/爆破/3389/3389字典大全/3389字典",
+          "kind": "file"
+        },
+        {
+          "path": "dict/big-dict_457M/爆破/3389/3389字典大全/3389字典/338911.txt",
+          "dest": "dicts/password/fuzzdb/爆破/3389/3389字典大全/3389字典",
+          "kind": "file"
+        },
+        {
+          "path": "dict/big-dict_457M/爆破/3389/3389字典大全/3389字典/33892.txt",
+          "dest": "dicts/password/fuzzdb/爆破/3389/3389字典大全/3389字典",
+          "kind": "file"
+        },
+        {
+          "path": "dict/big-dict_457M/爆破/3389/3389字典大全/3389字典/338925.txt",
+          "dest": "dicts/password/fuzzdb/爆破/3389/3389字典大全/3389字典",
+          "kind": "file"
+        },
+        {
+          "path": "dict/big-dict_457M/爆破/3389/3389字典大全/3389字典/338926.txt",
+          "dest": "dicts/password/fuzzdb/爆破/3389/3389字典大全/3389字典",
+          "kind": "file"
+        },
+        {
+          "path": "dict/big-dict_457M/爆破/3389/3389字典大全/3389字典/33893.txt",
+          "dest": "dicts/password/fuzzdb/爆破/3389/3389字典大全/3389字典",
+          "kind": "file"
+        },
+        {
+          "path": "dict/big-dict_457M/爆破/3389/3389字典大全/3389字典/33894.txt",
+          "dest": "dicts/password/fuzzdb/爆破/3389/3389字典大全/3389字典",
+          "kind": "file"
+        },
+        {
+          "path": "dict/big-dict_457M/爆破/3389/3389字典大全/3389字典/33895.txt",
+          "dest": "dicts/password/fuzzdb/爆破/3389/3389字典大全/3389字典",
+          "kind": "file"
+        },
+        {
+          "path": "dict/big-dict_457M/爆破/3389/3389字典大全/3389字典/33896.txt",
+          "dest": "dicts/password/fuzzdb/爆破/3389/3389字典大全/3389字典",
+          "kind": "file"
+        },
+        {
+          "path": "dict/big-dict_457M/爆破/3389/3389字典大全/3389字典/3389字典.txt",
+          "dest": "dicts/password/fuzzdb/爆破/3389/3389字典大全/3389字典",
+          "kind": "file"
+        },
+        {
+          "path": "dict/big-dict_457M/爆破/3389/3389字典大全/3389字典/IDC密码.txt",
+          "dest": "dicts/password/fuzzdb/爆破/3389/3389字典大全/3389字典",
+          "kind": "file"
+        },
+        {
+          "path": "dict/big-dict_457M/爆破/3389/3389字典大全/3389字典/IDC机房字典2.txt",
+          "dest": "dicts/password/fuzzdb/爆破/3389/3389字典大全/3389字典",
+          "kind": "file"
+        },
+        {
+          "path": "dict/big-dict_457M/爆破/3389/3389字典大全/3389字典/csdn常用密码.txt",
+          "dest": "dicts/password/fuzzdb/爆破/3389/3389字典大全/3389字典",
+          "kind": "file"
+        },
+        {
+          "path": "dict/big-dict_457M/爆破/3389/3389字典大全/3389字典/个人ID.txt",
+          "dest": "dicts/password/fuzzdb/爆破/3389/3389字典大全/3389字典",
+          "kind": "file"
+        },
+        {
+          "path": "dict/big-dict_457M/爆破/3389/3389字典大全/3389字典/强字典.txt",
+          "dest": "dicts/password/fuzzdb/爆破/3389/3389字典大全/3389字典",
+          "kind": "file"
+        },
+        {
+          "path": "dict/big-dict_457M/爆破/3389/3389字典大全/3389字典/明星渗透字典.txt",
+          "dest": "dicts/password/fuzzdb/爆破/3389/3389字典大全/3389字典",
+          "kind": "file"
+        },
+        {
+          "path": "dict/big-dict_457M/爆破/3389/3389字典大全/3389字典/机房字典.txt",
+          "dest": "dicts/password/fuzzdb/爆破/3389/3389字典大全/3389字典",
+          "kind": "file"
+        },
+        {
+          "path": "dict/big-dict_457M/爆破/3389/3389字典大全/3389字典/爆破字典.txt",
+          "dest": "dicts/password/fuzzdb/爆破/3389/3389字典大全/3389字典",
+          "kind": "file"
+        },
+        {
+          "path": "dict/big-dict_457M/爆破/3389/3389字典大全/3389字典2/122.224绍兴段字典.txt",
+          "dest": "dicts/password/fuzzdb/爆破/3389/3389字典大全/3389字典2",
+          "kind": "file"
+        },
+        {
+          "path": "dict/big-dict_457M/爆破/3389/3389字典大全/3389字典2/139字典.txt",
+          "dest": "dicts/password/fuzzdb/爆破/3389/3389字典大全/3389字典2",
+          "kind": "file"
+        },
+        {
+          "path": "dict/big-dict_457M/爆破/3389/3389字典大全/3389字典2/3389 23.txt",
+          "dest": "dicts/password/fuzzdb/爆破/3389/3389字典大全/3389字典2",
+          "kind": "file"
+        },
+        {
+          "path": "dict/big-dict_457M/爆破/3389/3389字典大全/3389字典2/3389爆破字典.txt",
+          "dest": "dicts/password/fuzzdb/爆破/3389/3389字典大全/3389字典2",
+          "kind": "file"
+        },
+        {
+          "path": "dict/big-dict_457M/爆破/3389/3389字典大全/3389字典2/4.30偷的字典.txt",
+          "dest": "dicts/password/fuzzdb/爆破/3389/3389字典大全/3389字典2",
+          "kind": "file"
+        },
+        {
+          "path": "dict/big-dict_457M/爆破/3389/3389字典大全/3389字典2/IDC密码.txt",
+          "dest": "dicts/password/fuzzdb/爆破/3389/3389字典大全/3389字典2",
+          "kind": "file"
+        },
+        {
+          "path": "dict/big-dict_457M/爆破/3389/3389字典大全/3389字典2/idc专用.txt",
+          "dest": "dicts/password/fuzzdb/爆破/3389/3389字典大全/3389字典2",
+          "kind": "file"
+        },
+        {
+          "path": "dict/big-dict_457M/爆破/3389/3389字典大全/3389字典2/pwd.txt",
+          "dest": "dicts/password/fuzzdb/爆破/3389/3389字典大全/3389字典2",
+          "kind": "file"
+        },
+        {
+          "path": "dict/big-dict_457M/爆破/3389/3389字典大全/3389字典2/个人ID.txt",
+          "dest": "dicts/password/fuzzdb/爆破/3389/3389字典大全/3389字典2",
+          "kind": "file"
+        },
+        {
+          "path": "dict/big-dict_457M/爆破/3389/3389字典大全/3389字典2/偷的字典.txt",
+          "dest": "dicts/password/fuzzdb/爆破/3389/3389字典大全/3389字典2",
+          "kind": "file"
+        },
+        {
+          "path": "dict/big-dict_457M/爆破/3389/3389字典大全/3389字典2/收集的突破密码.txt",
+          "dest": "dicts/password/fuzzdb/爆破/3389/3389字典大全/3389字典2",
+          "kind": "file"
+        },
+        {
+          "path": "dict/big-dict_457M/爆破/3389/3389字典大全/3389字典2/最新NT密码.txt",
+          "dest": "dicts/password/fuzzdb/爆破/3389/3389字典大全/3389字典2",
+          "kind": "file"
+        },
+        {
+          "path": "dict/big-dict_457M/爆破/3389/3389字典大全/3389字典2/机房字典1.txt",
+          "dest": "dicts/password/fuzzdb/爆破/3389/3389字典大全/3389字典2",
+          "kind": "file"
+        },
+        {
+          "path": "dict/big-dict_457M/爆破/3389/3389字典大全/3389字典2/机房字典2.txt",
+          "dest": "dicts/password/fuzzdb/爆破/3389/3389字典大全/3389字典2",
+          "kind": "file"
+        },
+        {
+          "path": "dict/big-dict_457M/爆破/3389/3389字典大全/3389字典2/机房字典牛B版.txt",
+          "dest": "dicts/password/fuzzdb/爆破/3389/3389字典大全/3389字典2",
+          "kind": "file"
+        },
+        {
+          "path": "dict/big-dict_457M/爆破/3389/3389字典大全/3389字典2/熊猫字典.txt",
+          "dest": "dicts/password/fuzzdb/爆破/3389/3389字典大全/3389字典2",
+          "kind": "file"
+        },
+        {
+          "path": "dict/big-dict_457M/爆破/3389/3389字典大全/3389字典2/狂魂专用字典1.txt",
+          "dest": "dicts/password/fuzzdb/爆破/3389/3389字典大全/3389字典2",
+          "kind": "file"
+        },
+        {
+          "path": "dict/big-dict_457M/爆破/3389/3389字典大全/3389字典2/狂魂专用字典2.txt",
+          "dest": "dicts/password/fuzzdb/爆破/3389/3389字典大全/3389字典2",
+          "kind": "file"
+        },
+        {
+          "path": "dict/big-dict_457M/爆破/3389/3389字典大全/3389字典2/装机密码.txt",
+          "dest": "dicts/password/fuzzdb/爆破/3389/3389字典大全/3389字典2",
+          "kind": "file"
+        },
+        {
+          "path": "dict/big-dict_457M/爆破/3389/3389字典大全/IDC字典，杠杠的  1小时24台/字典.txt",
+          "dest": "dicts/password/fuzzdb/爆破/3389/3389字典大全/IDC字典，杠杠的  1小时24台",
+          "kind": "file"
+        },
+        {
+          "path": "dict/big-dict_457M/爆破/3389/3389字典大全/专密码/3389.txt",
+          "dest": "dicts/password/fuzzdb/爆破/3389/3389字典大全/专密码",
+          "kind": "file"
+        },
+        {
+          "path": "dict/big-dict_457M/爆破/3389/3389字典大全/专密码/IDC强大字典.txt",
+          "dest": "dicts/password/fuzzdb/爆破/3389/3389字典大全/专密码",
+          "kind": "file"
+        },
+        {
+          "path": "dict/big-dict_457M/爆破/3389/3389字典大全/专密码/passes1.txt",
+          "dest": "dicts/password/fuzzdb/爆破/3389/3389字典大全/专密码",
+          "kind": "file"
+        },
+        {
+          "path": "dict/big-dict_457M/爆破/3389/3389字典大全/专密码/password.Dic",
+          "dest": "dicts/password/fuzzdb/爆破/3389/3389字典大全/专密码",
+          "kind": "file"
+        },
+        {
+          "path": "dict/big-dict_457M/爆破/3389/3389字典大全/专密码/个人整理的爆破字典.txt",
+          "dest": "dicts/password/fuzzdb/爆破/3389/3389字典大全/专密码",
+          "kind": "file"
+        },
+        {
+          "path": "dict/big-dict_457M/爆破/3389/3389字典大全/专密码/机房字典.txt",
+          "dest": "dicts/password/fuzzdb/爆破/3389/3389字典大全/专密码",
+          "kind": "file"
+        },
+        {
+          "path": "dict/big-dict_457M/爆破/3389/3389字典大全/专密码/英文名字典.dic",
+          "dest": "dicts/password/fuzzdb/爆破/3389/3389字典大全/专密码",
+          "kind": "file"
+        },
+        {
+          "path": "dict/big-dict_457M/爆破/3389/3389字典大全/强大的爆破3389字典/3389.txt",
+          "dest": "dicts/password/fuzzdb/爆破/3389/3389字典大全/强大的爆破3389字典",
+          "kind": "file"
+        },
+        {
+          "path": "dict/big-dict_457M/爆破/3389/3389字典大全/强大的爆破3389字典2/字典1.txt",
+          "dest": "dicts/password/fuzzdb/爆破/3389/3389字典大全/强大的爆破3389字典2",
+          "kind": "file"
+        },
+        {
+          "path": "dict/big-dict_457M/爆破/3389/3389字典大全/强大的爆破3389字典2/字典2.txt",
+          "dest": "dicts/password/fuzzdb/爆破/3389/3389字典大全/强大的爆破3389字典2",
+          "kind": "file"
+        },
+        {
+          "path": "dict/big-dict_457M/爆破/3389/3389字典大全/强大的爆破3389字典2/字典3.TXT",
+          "dest": "dicts/password/fuzzdb/爆破/3389/3389字典大全/强大的爆破3389字典2",
+          "kind": "file"
+        },
+        {
+          "path": "dict/big-dict_457M/爆破/3389/3389字典大全/强大的爆破3389字典2/字典4.txt",
+          "dest": "dicts/password/fuzzdb/爆破/3389/3389字典大全/强大的爆破3389字典2",
+          "kind": "file"
+        },
+        {
+          "path": "dict/big-dict_457M/爆破/3389/3389字典大全/强大的爆破3389字典2/字典5.txt",
+          "dest": "dicts/password/fuzzdb/爆破/3389/3389字典大全/强大的爆破3389字典2",
+          "kind": "file"
+        },
+        {
+          "path": "dict/big-dict_457M/爆破/3389/3389字典大全/强大的爆破3389字典2/字典6.txt",
+          "dest": "dicts/password/fuzzdb/爆破/3389/3389字典大全/强大的爆破3389字典2",
+          "kind": "file"
+        }
+      ]
+    },
+    {
+      "id": "intruder-payloads",
+      "url": "https://github.com/1N3/IntruderPayloads.git",
+      "ref": "master",
+      "homepage": "https://github.com/1N3/IntruderPayloads",
+      "license": "未声明（上游仓库没有 LICENSE 文件）",
+      "note": "只取 FuzzLists 里的三份口令。注入、XSS、目录、上传和用户名不收。",
+      "include": [
+        {
+          "path": "FuzzLists/passwords_quick.txt",
+          "dest": "dicts/password/intruder-payloads",
+          "kind": "file"
+        },
+        {
+          "path": "FuzzLists/passwords_medium.txt",
+          "dest": "dicts/password/intruder-payloads",
+          "kind": "file"
+        },
+        {
+          "path": "FuzzLists/passwords_long.txt",
+          "dest": "dicts/password/intruder-payloads",
+          "kind": "file"
+        }
+      ]
+    },
+    {
+      "id": "fuzzdict-underwood",
+      "url": "https://github.com/Underwood12/FuzzDict.git",
+      "ref": "master",
+      "homepage": "https://github.com/Underwood12/FuzzDict",
+      "license": "未声明（上游仓库没有 LICENSE 文件）",
+      "note": "只取口令。与 fuzzdb 内容相同的文件不重复收。注入、上传、用户名、姓名、MD5 和 base64 不收。",
+      "include": [
+        {
+          "path": "10号更新密码.txt",
+          "dest": "dicts/password/fuzzdict-underwood",
+          "kind": "file"
+        },
+        {
+          "path": "2012IDC字典集合.txt",
+          "dest": "dicts/password/fuzzdict-underwood",
+          "kind": "file"
+        },
+        {
+          "path": "eng_top_1500.txt",
+          "dest": "dicts/password/fuzzdict-underwood",
+          "kind": "file"
+        },
+        {
+          "path": "password_lijiejie收集.txt",
+          "dest": "dicts/password/fuzzdict-underwood",
+          "kind": "file"
+        },
+        {
+          "path": "sa字典.txt",
+          "dest": "dicts/password/fuzzdict-underwood",
+          "kind": "file"
+        },
+        {
+          "path": "webshell.txt",
+          "dest": "dicts/password/fuzzdict-underwood",
+          "kind": "file"
+        },
+        {
+          "path": "中性密码.txt",
+          "dest": "dicts/password/fuzzdict-underwood",
+          "kind": "file"
+        },
+        {
+          "path": "后台passwd.txt",
+          "dest": "dicts/password/fuzzdict-underwood",
+          "kind": "file"
+        },
+        {
+          "path": "大型密码.txt",
+          "dest": "dicts/password/fuzzdict-underwood",
+          "kind": "file"
+        },
+        {
+          "path": "字典10.txt",
+          "dest": "dicts/password/fuzzdict-underwood",
+          "kind": "file"
+        },
+        {
+          "path": "字典11.txt",
+          "dest": "dicts/password/fuzzdict-underwood",
+          "kind": "file"
+        },
+        {
+          "path": "字典12.txt",
+          "dest": "dicts/password/fuzzdict-underwood",
+          "kind": "file"
+        },
+        {
+          "path": "字典13.txt",
+          "dest": "dicts/password/fuzzdict-underwood",
+          "kind": "file"
+        },
+        {
+          "path": "字典14.txt",
+          "dest": "dicts/password/fuzzdict-underwood",
+          "kind": "file"
+        },
+        {
+          "path": "字典15.txt",
+          "dest": "dicts/password/fuzzdict-underwood",
+          "kind": "file"
+        },
+        {
+          "path": "字典4.txt",
+          "dest": "dicts/password/fuzzdict-underwood",
+          "kind": "file"
+        },
+        {
+          "path": "字典6.txt",
+          "dest": "dicts/password/fuzzdict-underwood",
+          "kind": "file"
+        },
+        {
+          "path": "字典7.txt",
+          "dest": "dicts/password/fuzzdict-underwood",
+          "kind": "file"
+        },
+        {
+          "path": "字典！.txt",
+          "dest": "dicts/password/fuzzdict-underwood",
+          "kind": "file"
+        },
+        {
+          "path": "小型密码.txt",
+          "dest": "dicts/password/fuzzdict-underwood",
+          "kind": "file"
+        },
+        {
+          "path": "小莫牛逼字典.txt",
+          "dest": "dicts/password/fuzzdict-underwood",
+          "kind": "file"
+        },
+        {
+          "path": "强大的密码爆破字典.txt",
+          "dest": "dicts/password/fuzzdict-underwood",
+          "kind": "file"
+        },
+        {
+          "path": "收集_爆破后台常用字典.txt",
+          "dest": "dicts/password/fuzzdict-underwood",
+          "kind": "file"
+        },
+        {
+          "path": "最大的字典.txt",
+          "dest": "dicts/password/fuzzdict-underwood",
+          "kind": "file"
+        },
+        {
+          "path": "给力渗透字典.txt",
+          "dest": "dicts/password/fuzzdict-underwood",
+          "kind": "file"
+        },
+        {
+          "path": "绝对强悍的字典.txt",
+          "dest": "dicts/password/fuzzdict-underwood",
+          "kind": "file"
+        },
+        {
+          "path": "绝对强悍的字典2.txt",
+          "dest": "dicts/password/fuzzdict-underwood",
+          "kind": "file"
+        },
+        {
+          "path": "我常用的爆破字典/10_million_password_list_top_100.txt",
+          "dest": "dicts/password/fuzzdict-underwood/我常用的爆破字典",
+          "kind": "file"
+        },
+        {
+          "path": "我常用的爆破字典/10_million_password_list_top_100000.txt",
+          "dest": "dicts/password/fuzzdict-underwood/我常用的爆破字典",
+          "kind": "file"
+        },
+        {
+          "path": "我常用的爆破字典/admin密码字典.txt",
+          "dest": "dicts/password/fuzzdict-underwood/我常用的爆破字典",
+          "kind": "file"
+        },
+        {
+          "path": "我常用的爆破字典/弱口令.txt",
+          "dest": "dicts/password/fuzzdict-underwood/我常用的爆破字典",
+          "kind": "file"
+        },
+        {
+          "path": "pwds.txt",
+          "dest": "dicts/password/fuzzdict-underwood",
+          "kind": "file"
+        },
+        {
+          "path": "pwdss.txt",
+          "dest": "dicts/password/fuzzdict-underwood",
+          "kind": "file"
+        },
+        {
+          "path": "很全的路由器默认初始密码集合.txt",
+          "dest": "dicts/password/fuzzdict-underwood",
+          "kind": "file"
+        }
+      ]
+    },
+    {
+      "id": "blasting-dictionary",
+      "url": "https://github.com/rootphantomer/Blasting_dictionary.git",
+      "ref": "master",
+      "homepage": "https://github.com/rootphantomer/Blasting_dictionary",
+      "license": "未声明（上游仓库没有 LICENSE 文件）",
+      "note": "只取口令。与已有快照相同的文件不重复收。路径、用户名、姓名、脚本，以及标明撞库的邮箱和口令不收。",
+      "include": [
+        {
+          "path": "weblogic默认密码列表.txt",
+          "dest": "dicts/password/blasting-dictionary",
+          "kind": "file"
+        },
+        {
+          "path": "webshellPassword.txt",
+          "dest": "dicts/password/blasting-dictionary",
+          "kind": "file"
+        },
+        {
+          "path": "常用密码.txt",
+          "dest": "dicts/password/blasting-dictionary",
+          "kind": "file"
+        },
+        {
+          "path": "自己收集的密码.txt",
+          "dest": "dicts/password/blasting-dictionary",
+          "kind": "file"
+        },
+        {
+          "path": "各类黑客大牛后门密码/各类黑客大牛后门密码.txt",
+          "dest": "dicts/password/blasting-dictionary/各类黑客大牛后门密码",
+          "kind": "file"
+        },
+        {
+          "path": "常用英文用户名和奇葩密码/passwords.txt",
+          "dest": "dicts/password/blasting-dictionary/常用英文用户名和奇葩密码",
+          "kind": "file"
+        },
+        {
+          "path": "top10W.txt",
+          "dest": "dicts/password/blasting-dictionary",
+          "kind": "file"
+        },
+        {
+          "path": "美国人字典/asteroids.txt",
+          "dest": "dicts/password/blasting-dictionary/美国人字典",
+          "kind": "file"
+        },
+        {
+          "path": "美国人字典/bacteria.txt",
+          "dest": "dicts/password/blasting-dictionary/美国人字典",
+          "kind": "file"
+        },
+        {
+          "path": "美国人字典/bible.txt",
+          "dest": "dicts/password/blasting-dictionary/美国人字典",
+          "kind": "file"
+        },
+        {
+          "path": "美国人字典/common.txt",
+          "dest": "dicts/password/blasting-dictionary/美国人字典",
+          "kind": "file"
+        }
+      ]
+    },
+    {
+      "id": "passworddic",
+      "url": "https://github.com/k8gege/PasswordDic.git",
+      "ref": "master",
+      "homepage": "https://github.com/k8gege/PasswordDic",
+      "license": "未声明（上游仓库没有 LICENSE 文件）",
+      "note": "只取尚未收录的年份 top 和 SSH、越南 top100。与已有文件相同的 top1000、top100 和 2011、2012 不重复收。子域名和图片不收。",
+      "include": [
+        {
+          "path": "2017_top100.txt",
+          "dest": "dicts/password/passworddic",
+          "kind": "file"
+        },
+        {
+          "path": "2019_top100.txt",
+          "dest": "dicts/password/passworddic",
+          "kind": "file"
+        },
+        {
+          "path": "top100_ssh_vps.txt",
+          "dest": "dicts/password/passworddic",
+          "kind": "file"
+        },
+        {
+          "path": "top100_vn.txt",
+          "dest": "dicts/password/passworddic",
+          "kind": "file"
+        },
+        {
+          "path": "top25/2013.txt",
+          "dest": "dicts/password/passworddic/top25",
+          "kind": "file"
+        },
+        {
+          "path": "top25/2014.txt",
+          "dest": "dicts/password/passworddic/top25",
+          "kind": "file"
+        },
+        {
+          "path": "top25/2015.txt",
+          "dest": "dicts/password/passworddic/top25",
+          "kind": "file"
+        },
+        {
+          "path": "top25/2016.txt",
+          "dest": "dicts/password/passworddic/top25",
+          "kind": "file"
+        },
+        {
+          "path": "top25/2017.txt",
+          "dest": "dicts/password/passworddic/top25",
+          "kind": "file"
+        },
+        {
+          "path": "top25/2018.txt",
+          "dest": "dicts/password/passworddic/top25",
+          "kind": "file"
+        },
+        {
+          "path": "top25/2019.txt",
+          "dest": "dicts/password/passworddic/top25",
+          "kind": "file"
+        }
+      ]
+    },
+    {
+      "id": "hacker-dictionary",
+      "url": "https://github.com/dahezhiquan/HackerDictionary.git",
+      "ref": "main",
+      "homepage": "https://github.com/dahezhiquan/HackerDictionary",
+      "license": "MIT",
+      "note": "只取常用密码和生日。WIFI密码top2000 与生日列表是同一份文件，只留生日那份。子域名、姓名、用户名、目录、敏感词、漏洞 payload 和电话号码不收。",
+      "include": [
+        {
+          "path": "LICENSE",
+          "dest": "dicts/password/hacker-dictionary",
+          "kind": "file"
+        },
+        {
+          "path": "常用个人信息/生日top10万.txt",
+          "dest": "dicts/password/hacker-dictionary/常用个人信息",
+          "kind": "file"
+        },
+        {
+          "path": "常用密码/常用webshell密码top1万.txt",
+          "dest": "dicts/password/hacker-dictionary/常用密码",
+          "kind": "file"
+        },
+        {
+          "path": "常用密码/常用安全设备密码top500.txt",
+          "dest": "dicts/password/hacker-dictionary/常用密码",
+          "kind": "file"
+        },
+        {
+          "path": "常用密码/常用密码top10.txt",
+          "dest": "dicts/password/hacker-dictionary/常用密码",
+          "kind": "file"
+        },
+        {
+          "path": "常用密码/常用密码top100.txt",
+          "dest": "dicts/password/hacker-dictionary/常用密码",
+          "kind": "file"
+        },
+        {
+          "path": "常用密码/常用密码top1000.txt",
+          "dest": "dicts/password/hacker-dictionary/常用密码",
+          "kind": "file"
+        },
+        {
+          "path": "常用密码/常用密码top100万.txt",
+          "dest": "dicts/password/hacker-dictionary/常用密码",
+          "kind": "file"
+        },
+        {
+          "path": "常用密码/常用密码top200.txt",
+          "dest": "dicts/password/hacker-dictionary/常用密码",
+          "kind": "file"
+        },
+        {
+          "path": "常用密码/分国家/中国人常用密码top1000.txt",
+          "dest": "dicts/password/hacker-dictionary/常用密码/分国家",
+          "kind": "file"
+        },
+        {
+          "path": "常用密码/分国家/美国人常用密码top1万.txt",
+          "dest": "dicts/password/hacker-dictionary/常用密码/分国家",
+          "kind": "file"
+        },
+        {
+          "path": "常用密码/分国家/美国人常用密码top200.txt",
+          "dest": "dicts/password/hacker-dictionary/常用密码/分国家",
+          "kind": "file"
+        },
+        {
+          "path": "常用密码/分密码规则/符合四个条件密码top1600.txt",
+          "dest": "dicts/password/hacker-dictionary/常用密码/分密码规则",
+          "kind": "file"
+        },
+        {
+          "path": "常用密码/分密码规则/至少存在一个大写字母一个小写字母一个数字密码top6万.txt",
+          "dest": "dicts/password/hacker-dictionary/常用密码/分密码规则",
+          "kind": "file"
+        },
+        {
+          "path": "常用密码/分密码规则/至少存在一个字母一个数字一个特殊符号密码top3万.txt",
+          "dest": "dicts/password/hacker-dictionary/常用密码/分密码规则",
+          "kind": "file"
+        },
+        {
+          "path": "常用密码/纯字母密码/大写字母1位.txt",
+          "dest": "dicts/password/hacker-dictionary/常用密码/纯字母密码",
+          "kind": "file"
+        },
+        {
+          "path": "常用密码/纯字母密码/大写字母2位.txt",
+          "dest": "dicts/password/hacker-dictionary/常用密码/纯字母密码",
+          "kind": "file"
+        },
+        {
+          "path": "常用密码/纯字母密码/大写字母3位.txt",
+          "dest": "dicts/password/hacker-dictionary/常用密码/纯字母密码",
+          "kind": "file"
+        },
+        {
+          "path": "常用密码/纯字母密码/大写字母4位.txt",
+          "dest": "dicts/password/hacker-dictionary/常用密码/纯字母密码",
+          "kind": "file"
+        },
+        {
+          "path": "常用密码/纯字母密码/小写字母1位.txt",
+          "dest": "dicts/password/hacker-dictionary/常用密码/纯字母密码",
+          "kind": "file"
+        },
+        {
+          "path": "常用密码/纯字母密码/小写字母2位.txt",
+          "dest": "dicts/password/hacker-dictionary/常用密码/纯字母密码",
+          "kind": "file"
+        },
+        {
+          "path": "常用密码/纯字母密码/小写字母3位.txt",
+          "dest": "dicts/password/hacker-dictionary/常用密码/纯字母密码",
+          "kind": "file"
+        },
+        {
+          "path": "常用密码/纯字母密码/小写字母4位.txt",
+          "dest": "dicts/password/hacker-dictionary/常用密码/纯字母密码",
+          "kind": "file"
+        },
+        {
+          "path": "常用密码/纯字母密码/小写字母5位.txt",
+          "dest": "dicts/password/hacker-dictionary/常用密码/纯字母密码",
+          "kind": "file"
+        },
+        {
+          "path": "常用密码/纯数字密码/纯数字1-3位.txt",
+          "dest": "dicts/password/hacker-dictionary/常用密码/纯数字密码",
+          "kind": "file"
+        },
+        {
+          "path": "常用密码/纯数字密码/纯数字4位.txt",
+          "dest": "dicts/password/hacker-dictionary/常用密码/纯数字密码",
+          "kind": "file"
+        },
+        {
+          "path": "常用密码/纯数字密码/纯数字5位.txt",
+          "dest": "dicts/password/hacker-dictionary/常用密码/纯数字密码",
+          "kind": "file"
+        },
+        {
+          "path": "常用密码/纯数字密码/纯数字6位.txt",
+          "dest": "dicts/password/hacker-dictionary/常用密码/纯数字密码",
+          "kind": "file"
+        },
+        {
+          "path": "常用密码/纯数字密码/纯数字7位.txt",
+          "dest": "dicts/password/hacker-dictionary/常用密码/纯数字密码",
+          "kind": "file"
+        },
+        {
+          "path": "常用密码/组件密码/FTP密码top100.txt",
+          "dest": "dicts/password/hacker-dictionary/常用密码/组件密码",
+          "kind": "file"
+        },
+        {
+          "path": "常用密码/组件密码/MsSQL密码top17万.txt",
+          "dest": "dicts/password/hacker-dictionary/常用密码/组件密码",
+          "kind": "file"
+        }
+      ]
+    },
+    {
+      "id": "pentest-dic",
+      "url": "https://github.com/cwkiller/Pentest_Dic.git",
+      "ref": "master",
+      "homepage": "https://github.com/cwkiller/Pentest_Dic",
+      "license": "未声明（上游仓库没有 LICENSE 文件）",
+      "note": "只取验证码、常用口令、webshell 口令、日期、防火墙默认口令和身份证后六位。用户名、姓名、手机号、子域名、注入和路径不收。Basic 认证的 base64 账号口令不收。",
+      "include": [
+        {
+          "path": "万能验证码.txt",
+          "dest": "dicts/password/pentest-dic",
+          "kind": "file"
+        },
+        {
+          "path": "账号密码字典/passtop6000.txt",
+          "dest": "dicts/password/pentest-dic/账号密码字典",
+          "kind": "file"
+        },
+        {
+          "path": "账号密码字典/webshellpassword.txt",
+          "dest": "dicts/password/pentest-dic/账号密码字典",
+          "kind": "file"
+        },
+        {
+          "path": "账号密码字典/yyyymmdd-1960-2020.txt",
+          "dest": "dicts/password/pentest-dic/账号密码字典",
+          "kind": "file"
+        },
+        {
+          "path": "账号密码字典/国内防火墙默认密码.txt",
+          "dest": "dicts/password/pentest-dic/账号密码字典",
+          "kind": "file"
+        },
+        {
+          "path": "账号密码字典/多账号爆破小字典.txt",
+          "dest": "dicts/password/pentest-dic/账号密码字典",
+          "kind": "file"
+        },
+        {
+          "path": "账号密码字典/常用密码.txt",
+          "dest": "dicts/password/pentest-dic/账号密码字典",
+          "kind": "file"
+        },
+        {
+          "path": "账号密码字典/身份证后6位.txt",
+          "dest": "dicts/password/pentest-dic/账号密码字典",
+          "kind": "file"
+        }
+      ]
+    },
+    {
+      "id": "wifidic",
+      "url": "https://github.com/tonyxiahua/WifiDic.git",
+      "ref": "master",
+      "homepage": "https://github.com/tonyxiahua/WifiDic",
+      "license": "未声明（上游仓库没有 LICENSE 文件）",
+      "note": "只取无线口令文本。相同内容只留一份。握手包、hosts 和 .DS_Store 不收。",
+      "include": [
+        {
+          "path": "03.txt",
+          "dest": "dicts/password/wifidic",
+          "kind": "file"
+        },
+        {
+          "path": "04.txt",
+          "dest": "dicts/password/wifidic",
+          "kind": "file"
+        },
+        {
+          "path": "05.txt",
+          "dest": "dicts/password/wifidic",
+          "kind": "file"
+        },
+        {
+          "path": "Wpa2.txt",
+          "dest": "dicts/password/wifidic",
+          "kind": "file"
+        },
+        {
+          "path": "dic winrar.txt",
+          "dest": "dicts/password/wifidic",
+          "kind": "file"
+        },
+        {
+          "path": "dic-1.txt",
+          "dest": "dicts/password/wifidic",
+          "kind": "file"
+        },
+        {
+          "path": "dic-4eng.txt",
+          "dest": "dicts/password/wifidic",
+          "kind": "file"
+        },
+        {
+          "path": "idc-2-superdic.txt",
+          "dest": "dicts/password/wifidic",
+          "kind": "file"
+        },
+        {
+          "path": "字典5-6000常用密码字典.txt",
+          "dest": "dicts/password/wifidic",
+          "kind": "file"
+        },
+        {
+          "path": "新字典10-常见无线路由弱密码，不用任何工具、软件，成功率30%左右.txt",
+          "dest": "dicts/password/wifidic",
+          "kind": "file"
+        },
+        {
+          "path": "新字典10-常见无线路由弱密码，不用任何工具、软件，成功率30%左右（副）.txt",
+          "dest": "dicts/password/wifidic",
+          "kind": "file"
+        },
+        {
+          "path": "新字典11-弱密码合集.txt",
+          "dest": "dicts/password/wifidic",
+          "kind": "file"
+        },
+        {
+          "path": "新字典5-生日+弱密码+常用单词字典.txt",
+          "dest": "dicts/password/wifidic",
+          "kind": "file"
+        },
+        {
+          "path": "新字典6-弱口令集.txt",
+          "dest": "dicts/password/wifidic",
+          "kind": "file"
+        },
+        {
+          "path": "新字典7-1字母+生日50-00字典.txt",
+          "dest": "dicts/password/wifidic",
+          "kind": "file"
+        },
+        {
+          "path": "新字典8-1955-2015生日密码.txt",
+          "dest": "dicts/password/wifidic",
+          "kind": "file"
+        },
+        {
+          "path": "新字典9-BT3原装字典（常见英文）：wordlist.txt",
+          "dest": "dicts/password/wifidic",
+          "kind": "file"
+        }
+      ]
+    },
+    {
+      "id": "weak-password",
+      "url": "https://github.com/tgeaus/weak-password.git",
+      "ref": "master",
+      "homepage": "https://github.com/tgeaus/weak-password",
+      "license": "未声明（上游仓库没有 LICENSE 文件）",
+      "note": "只取单词、常用口令、FTP 口令和服务默认口令。目录、扩展名、用户名、注入、XSS 和路径不收。",
+      "include": [
+        {
+          "path": "Password dictionary/0-9数字.dict",
+          "dest": "dicts/password/weak-password/Password dictionary",
+          "kind": "file"
+        },
+        {
+          "path": "Password dictionary/10个单词字母组合.txt",
+          "dest": "dicts/password/weak-password/Password dictionary",
+          "kind": "file"
+        },
+        {
+          "path": "Password dictionary/10个字母的单词.dict",
+          "dest": "dicts/password/weak-password/Password dictionary",
+          "kind": "file"
+        },
+        {
+          "path": "Password dictionary/11个字母的单词.dict",
+          "dest": "dicts/password/weak-password/Password dictionary",
+          "kind": "file"
+        },
+        {
+          "path": "Password dictionary/12个字母的单词.dict",
+          "dest": "dicts/password/weak-password/Password dictionary",
+          "kind": "file"
+        },
+        {
+          "path": "Password dictionary/224条webshell密码.dict",
+          "dest": "dicts/password/weak-password/Password dictionary",
+          "kind": "file"
+        },
+        {
+          "path": "Password dictionary/3个字母单词.dict",
+          "dest": "dicts/password/weak-password/Password dictionary",
+          "kind": "file"
+        },
+        {
+          "path": "Password dictionary/4个字母的单词.dict",
+          "dest": "dicts/password/weak-password/Password dictionary",
+          "kind": "file"
+        },
+        {
+          "path": "Password dictionary/5个字母的单词.dict",
+          "dest": "dicts/password/weak-password/Password dictionary",
+          "kind": "file"
+        },
+        {
+          "path": "Password dictionary/6个字母的单词.dict",
+          "dest": "dicts/password/weak-password/Password dictionary",
+          "kind": "file"
+        },
+        {
+          "path": "Password dictionary/7个字母的单词.dict",
+          "dest": "dicts/password/weak-password/Password dictionary",
+          "kind": "file"
+        },
+        {
+          "path": "Password dictionary/8个字母的单词.dict",
+          "dest": "dicts/password/weak-password/Password dictionary",
+          "kind": "file"
+        },
+        {
+          "path": "Password dictionary/9个字母的单词.dict",
+          "dest": "dicts/password/weak-password/Password dictionary",
+          "kind": "file"
+        },
+        {
+          "path": "Password dictionary/A-Z大写字母.dict",
+          "dest": "dicts/password/weak-password/Password dictionary",
+          "kind": "file"
+        },
+        {
+          "path": "Password dictionary/FtpPassword.dict",
+          "dest": "dicts/password/weak-password/Password dictionary",
+          "kind": "file"
+        },
+        {
+          "path": "Password dictionary/a-z小写字母.dict",
+          "dest": "dicts/password/weak-password/Password dictionary",
+          "kind": "file"
+        },
+        {
+          "path": "Password dictionary/国外常用密码.dict",
+          "dest": "dicts/password/weak-password/Password dictionary",
+          "kind": "file"
+        },
+        {
+          "path": "Password dictionary/常用密码.dict",
+          "dest": "dicts/password/weak-password/Password dictionary",
+          "kind": "file"
+        },
+        {
+          "path": "默认用户名密码/db2/db2_default_pass.txt",
+          "dest": "dicts/password/weak-password/默认用户名密码/db2",
+          "kind": "file"
+        },
+        {
+          "path": "默认用户名密码/db2/db2_default_userpass.txt",
+          "dest": "dicts/password/weak-password/默认用户名密码/db2",
+          "kind": "file"
+        },
+        {
+          "path": "默认用户名密码/generic-listpairs/http_default_pass.txt",
+          "dest": "dicts/password/weak-password/默认用户名密码/generic-listpairs",
+          "kind": "file"
+        },
+        {
+          "path": "默认用户名密码/generic-listpairs/http_default_userpass.txt",
+          "dest": "dicts/password/weak-password/默认用户名密码/generic-listpairs",
+          "kind": "file"
+        },
+        {
+          "path": "默认用户名密码/oracle/_hci_oracle_passwords.txt",
+          "dest": "dicts/password/weak-password/默认用户名密码/oracle",
+          "kind": "file"
+        },
+        {
+          "path": "默认用户名密码/oracle/_oracle_default_passwords.txt",
+          "dest": "dicts/password/weak-password/默认用户名密码/oracle",
+          "kind": "file"
+        },
+        {
+          "path": "默认用户名密码/postgres/postgres_default_pass.txt",
+          "dest": "dicts/password/weak-password/默认用户名密码/postgres",
+          "kind": "file"
+        },
+        {
+          "path": "默认用户名密码/postgres/postgres_default_userpass.txt",
+          "dest": "dicts/password/weak-password/默认用户名密码/postgres",
+          "kind": "file"
+        },
+        {
+          "path": "默认用户名密码/tomcat/tomcat_mgr_default_pass.txt",
+          "dest": "dicts/password/weak-password/默认用户名密码/tomcat",
+          "kind": "file"
+        },
+        {
+          "path": "默认用户名密码/tomcat/tomcat_mgr_default_userpass.txt",
+          "dest": "dicts/password/weak-password/默认用户名密码/tomcat",
+          "kind": "file"
+        }
+      ]
+    },
+    {
+      "id": "rw-password",
+      "url": "https://github.com/r35tart/RW_Password.git",
+      "ref": "master",
+      "homepage": "https://github.com/r35tart/RW_Password",
+      "license": "未声明（上游仓库没有 LICENSE 文件）",
+      "note": "口令文本和压缩包。生成脚本不收。与已有仓库不是同一份字节，单独保留。",
+      "include": [
+        {
+          "path": "四个条件至少满足三个的6位数密码107965条.txt",
+          "dest": "dicts/password/rw-password",
+          "kind": "file"
+        },
+        {
+          "path": "四个条件至少满足三个的8位数密码91286条.txt",
+          "dest": "dicts/password/rw-password",
+          "kind": "file"
+        },
+        {
+          "path": "密码字典4952222条.rar",
+          "dest": "dicts/password/rw-password",
+          "kind": "file"
+        },
+        {
+          "path": "数字和字母同时存在的6位数密码76905条.txt",
+          "dest": "dicts/password/rw-password",
+          "kind": "file"
+        },
+        {
+          "path": "数字和字母同时存在的8位数密码60850条.txt",
+          "dest": "dicts/password/rw-password",
+          "kind": "file"
+        },
+        {
+          "path": "符合四个条件的6位数密码1633条.txt",
+          "dest": "dicts/password/rw-password",
+          "kind": "file"
+        },
+        {
+          "path": "符合四个条件的8位数密码1420条.txt",
+          "dest": "dicts/password/rw-password",
+          "kind": "file"
+        },
+        {
+          "path": "至少存在一个大写字母一个小写字母一个数字的6位数密码75945条.txt",
+          "dest": "dicts/password/rw-password",
+          "kind": "file"
+        },
+        {
+          "path": "至少存在一个大写字母一个小写字母一个数字的8位数密码59995条.txt",
+          "dest": "dicts/password/rw-password",
+          "kind": "file"
+        },
+        {
+          "path": "至少存在一个字母一个数字一个特殊符号的6位数密码27566条.txt",
+          "dest": "dicts/password/rw-password",
+          "kind": "file"
+        },
+        {
+          "path": "至少存在一个字母一个数字一个特殊符号的8位数密码26860条.txt",
+          "dest": "dicts/password/rw-password",
+          "kind": "file"
+        }
+      ]
+    },
+    {
+      "id": "fuzzdict-log4she11",
+      "url": "https://github.com/log4she11/FuzzDict.git",
+      "ref": "master",
+      "homepage": "https://github.com/log4she11/FuzzDict",
+      "license": "Apache-2.0",
+      "note": "只取破解字典里的口令。破解软件、姓名、汉字、域名后缀、手机号序列，以及已经在 WifiDic 或 Somd5 里的相同文件不收。",
+      "include": [
+        {
+          "path": "LICENSE",
+          "dest": "dicts/password/fuzzdict-log4she11",
+          "kind": "file"
+        },
+        {
+          "path": "破解字典/(1-100W).TXT",
+          "dest": "dicts/password/fuzzdict-log4she11/破解字典",
+          "kind": "file"
+        },
+        {
+          "path": "破解字典/(101W-200W).TXT",
+          "dest": "dicts/password/fuzzdict-log4she11/破解字典",
+          "kind": "file"
+        },
+        {
+          "path": "破解字典/(201W-300W).TXT",
+          "dest": "dicts/password/fuzzdict-log4she11/破解字典",
+          "kind": "file"
+        },
+        {
+          "path": "破解字典/(301W-400W).TXT",
+          "dest": "dicts/password/fuzzdict-log4she11/破解字典",
+          "kind": "file"
+        },
+        {
+          "path": "破解字典/(401W-500W).TXT",
+          "dest": "dicts/password/fuzzdict-log4she11/破解字典",
+          "kind": "file"
+        },
+        {
+          "path": "破解字典/123.txt",
+          "dest": "dicts/password/fuzzdict-log4she11/破解字典",
+          "kind": "file"
+        },
+        {
+          "path": "破解字典/142183.txt",
+          "dest": "dicts/password/fuzzdict-log4she11/破解字典",
+          "kind": "file"
+        },
+        {
+          "path": "破解字典/Beini-1.1 中的新字典.txt",
+          "dest": "dicts/password/fuzzdict-log4she11/破解字典",
+          "kind": "file"
+        },
+        {
+          "path": "破解字典/PassWord2.txt",
+          "dest": "dicts/password/fuzzdict-log4she11/破解字典",
+          "kind": "file"
+        },
+        {
+          "path": "破解字典/all_birth(vip).txt",
+          "dest": "dicts/password/fuzzdict-log4she11/破解字典",
+          "kind": "file"
+        },
+        {
+          "path": "破解字典/bir.txt",
+          "dest": "dicts/password/fuzzdict-log4she11/破解字典",
+          "kind": "file"
+        },
+        {
+          "path": "破解字典/三字母+单一数字.txt",
+          "dest": "dicts/password/fuzzdict-log4she11/破解字典",
+          "kind": "file"
+        },
+        {
+          "path": "破解字典/两个字母+单一数字.txt",
+          "dest": "dicts/password/fuzzdict-log4she11/破解字典",
+          "kind": "file"
+        },
+        {
+          "path": "破解字典/很全的路由器默认初始密码集合.txt",
+          "dest": "dicts/password/fuzzdict-log4she11/破解字典",
+          "kind": "file"
+        },
+        {
+          "path": "破解字典/拼音_数字.txt",
+          "dest": "dicts/password/fuzzdict-log4she11/破解字典",
+          "kind": "file"
+        },
+        {
+          "path": "破解字典/400W常用密码/400W常用密码.7z",
+          "dest": "dicts/password/fuzzdict-log4she11/破解字典/400W常用密码",
+          "kind": "file"
+        },
+        {
+          "path": "破解字典/生日1980-2010年/wordlist.txt",
+          "dest": "dicts/password/fuzzdict-log4she11/破解字典/生日1980-2010年",
+          "kind": "file"
+        },
+        {
+          "path": "破解字典/超级字典/超级字典.txt",
+          "dest": "dicts/password/fuzzdict-log4she11/破解字典/超级字典",
+          "kind": "file"
+        }
+      ]
+    }
+  ]
+}
